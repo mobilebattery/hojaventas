@@ -4,6 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#84bd00" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Baterías" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%23ffffff'/%3E%3Crect x='136' y='118' width='66' height='46' rx='12' fill='%2384bd00'/%3E%3Crect x='310' y='118' width='66' height='46' rx='12' fill='%23ffffff' stroke='%2384bd00' stroke-width='16'/%3E%3Crect x='84' y='158' width='344' height='236' rx='40' fill='%2384bd00'/%3E%3Cg transform='translate(148,168) scale(9)' fill='%23000000'%3E%3Cpath d='M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z'/%3E%3C/g%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" id="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%23ffffff'/%3E%3Crect x='136' y='118' width='66' height='46' rx='12' fill='%2384bd00'/%3E%3Crect x='310' y='118' width='66' height='46' rx='12' fill='%23ffffff' stroke='%2384bd00' stroke-width='16'/%3E%3Crect x='84' y='158' width='344' height='236' rx='40' fill='%2384bd00'/%3E%3Cg transform='translate(148,168) scale(9)' fill='%23000000'%3E%3Cpath d='M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z'/%3E%3C/g%3E%3C/svg%3E" />
   <title>Hoja de Ventas — bateriasadomicilio.es</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1971,6 +1977,48 @@
     renderServices();
     renderStock();
     updateTotals();
+
+    // Generación dinámica de icono PNG y manifiesto PWA para instalación en móvil/escritorio
+    (function setupPWA() {
+      const iconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#ffffff"/><rect x="136" y="118" width="66" height="46" rx="12" fill="#84bd00"/><rect x="310" y="118" width="66" height="46" rx="12" fill="#ffffff" stroke="#84bd00" stroke-width="16"/><rect x="84" y="158" width="344" height="236" rx="40" fill="#84bd00"/><g transform="translate(148,168) scale(9)" fill="#000000"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></g></svg>`;
+      const svgDataUrl = `data:image/svg+xml,${encodeURIComponent(iconSvg)}`;
+
+      try {
+        const canvas = document.createElement("canvas");
+        canvas.width = 512;
+        canvas.height = 512;
+        const ctx = canvas.getContext("2d");
+        const img = new Image();
+        img.onload = () => {
+          ctx.drawImage(img, 0, 0, 512, 512);
+          const pngUrl = canvas.toDataURL("image/png");
+          const appleIcon = document.getElementById("apple-touch-icon");
+          if (appleIcon) appleIcon.href = pngUrl;
+
+          const manifest = {
+            name: "Hoja de Ventas — bateriasadomicilio.es",
+            short_name: "Baterías",
+            description: "Parte diario de cambio de batería",
+            start_url: window.location.href,
+            display: "standalone",
+            background_color: "#f3f5f2",
+            theme_color: "#84bd00",
+            icons: [
+              { src: pngUrl, sizes: "512x512", type: "image/png", purpose: "any maskable" },
+              { src: svgDataUrl, sizes: "any", type: "image/svg+xml" }
+            ]
+          };
+          const blob = new Blob([JSON.stringify(manifest)], { type: "application/manifest+json" });
+          const link = document.createElement("link");
+          link.rel = "manifest";
+          link.href = URL.createObjectURL(blob);
+          document.head.appendChild(link);
+        };
+        img.src = svgDataUrl;
+      } catch (err) {
+        console.warn("No se pudo generar el manifiesto PWA:", err);
+      }
+    })();
   </script>
 </body>
 </html>
