@@ -4,18 +4,22 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#84bd00" />
-  <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="apple-mobile-web-app-title" content="Baterías" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%23ffffff'/%3E%3Crect x='136' y='118' width='66' height='46' rx='12' fill='%2384bd00'/%3E%3Crect x='310' y='118' width='66' height='46' rx='12' fill='%23ffffff' stroke='%2384bd00' stroke-width='16'/%3E%3Crect x='84' y='158' width='344' height='236' rx='40' fill='%2384bd00'/%3E%3Cg transform='translate(148,168) scale(9)' fill='%23000000'%3E%3Cpath d='M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z'/%3E%3C/g%3E%3C/svg%3E" />
-  <link rel="apple-touch-icon" id="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%23ffffff'/%3E%3Crect x='136' y='118' width='66' height='46' rx='12' fill='%2384bd00'/%3E%3Crect x='310' y='118' width='66' height='46' rx='12' fill='%23ffffff' stroke='%2384bd00' stroke-width='16'/%3E%3Crect x='84' y='158' width='344' height='236' rx='40' fill='%2384bd00'/%3E%3Cg transform='translate(148,168) scale(9)' fill='%23000000'%3E%3Cpath d='M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z'/%3E%3C/g%3E%3C/svg%3E" />
-  <title>Hoja de Ventas — bateriasadomicilio.es</title>
+  <meta name="apple-mobile-web-app-title" content="Hoja de Venta" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>Hoja de Venta — bateriasadomicilio.es</title>
+
+  <!-- Favicon SVG dinámico -->
+  <link id="app-favicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='108' fill='%2384bd00'/%3E%3Crect x='136' y='118' width='76' height='46' rx='14' fill='%23ffffff'/%3E%3Crect x='300' y='118' width='76' height='46' rx='14' fill='%23ffffff'/%3E%3Crect x='84' y='156' width='344' height='244' rx='36' fill='%23ffffff'/%3E%3Cpath d='M330 222c-3-9-11-15-21-15H203c-10 0-18 6-21 15l-24 68v96c0 8 7 15 15 15h16c8 0 15-7 15-15v-14h104v14c0 8 7 15 15 15h16c8 0 15-7 15-15v-96l-24-68zM198 332c-12 0-22-10-22-22s10-22 22-22 22 10 22 22-10 22-22 22zm116 0c-12 0-22-10-22-22s10-22 22-22 22 10 22 22-10 22-22 22zM186 274l20-52h100l20 52H186z' fill='%234d4d4d'/%3E%3C/svg%3E" />
+  <link id="apple-touch-icon" rel="apple-touch-icon" href="" />
+  <link id="pwa-manifest" rel="manifest" href="" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
   <style>
-    /* Variables de marca y tipografía redondeada */
     :root {
       --brand-green: #84bd00;
       --brand-green-dark: #6d9c00;
@@ -42,7 +46,6 @@
       font-family: var(--font-brand);
     }
 
-    /* Ocultar flechas de subir/bajar en campos numéricos */
     input[type="number"]::-webkit-outer-spin-button,
     input[type="number"]::-webkit-inner-spin-button {
       -webkit-appearance: none;
@@ -62,7 +65,6 @@
       justify-content: center;
     }
 
-    /* Fondo en mosaico de baterías verdes */
     .bg-battery-mosaic {
       background-color: #f4f7f2;
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='64' viewBox='0 0 96 64'%3E%3Cg fill='%2384bd00' fill-opacity='0.11'%3E%3Crect x='10' y='14' width='32' height='20' rx='3'/%3E%3Crect x='15' y='10' width='6' height='4' rx='1'/%3E%3Crect x='31' y='10' width='6' height='4' rx='1'/%3E%3Crect x='58' y='38' width='32' height='20' rx='3'/%3E%3Crect x='63' y='34' width='6' height='4' rx='1'/%3E%3Crect x='79' y='34' width='6' height='4' rx='1'/%3E%3C/g%3E%3C/svg%3E");
@@ -77,7 +79,6 @@
       position: relative;
     }
 
-    /* Cabecera y logotipo con dos bornes superiores */
     .brand-header {
       background: #ffffff;
       border: 1px solid var(--border-soft);
@@ -175,7 +176,6 @@
       font-size: 1.06rem;
     }
 
-    /* Tarjetas móviles */
     .card {
       background: rgba(255, 255, 255, 0.96);
       border: 1px solid var(--border-soft);
@@ -312,7 +312,7 @@
 
     .stock-row {
       display: grid;
-      grid-template-columns: 1fr 68px 34px;
+      grid-template-columns: 1fr 62px 36px;
       gap: 5px;
       align-items: center;
       margin-bottom: 6px;
@@ -332,7 +332,6 @@
       padding-top: 6px;
     }
 
-    /* Barra inferior fija */
     .bottom-bar {
       position: fixed;
       left: 50%;
@@ -352,7 +351,6 @@
       font-size: 0.89rem;
     }
 
-    /* Modal de Servicio */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -365,6 +363,10 @@
     .modal-backdrop.open {
       display: flex;
     }
+    .modal-backdrop.centered {
+      align-items: center;
+      padding: 16px;
+    }
 
     .modal-sheet {
       width: 100%;
@@ -374,6 +376,14 @@
       background: #ffffff;
       border-radius: 16px 16px 0 0;
       padding: 14px;
+    }
+    .modal-card {
+      width: 100%;
+      max-width: 360px;
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
     }
 
     .prefix-group {
@@ -421,7 +431,6 @@
       cursor: pointer;
     }
 
-    /* Selector de tipo de vehículo dentro del modal */
     .vehicle-type-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -455,7 +464,6 @@
       display: block;
     }
 
-    /* Vista Previa / PDF (A4 Horizontal, solo visible en #preview-modal) */
     #preview-modal {
       position: fixed;
       inset: 0;
@@ -520,7 +528,6 @@
       color: #4b5563;
     }
 
-    /* Tabla única sincronizada fila a fila con columnas X estrechas */
     .pdf-sync-table {
       width: 100%;
       border-collapse: collapse;
@@ -575,23 +582,11 @@
     .col-usa  { width: 17px; min-width: 17px; max-width: 17px; text-align: center; padding-left: 0 !important; padding-right: 0 !important; }
 
     .pdf-sync-table th.col-asis,
-    .pdf-sync-table td.col-asis {
-      width: 16px;
-      min-width: 16px;
-      max-width: 16px;
-    }
+    .pdf-sync-table td.col-asis { width: 16px; min-width: 16px; max-width: 16px; }
     .pdf-sync-table th.col-arr,
-    .pdf-sync-table td.col-arr {
-      width: 18px;
-      min-width: 18px;
-      max-width: 18px;
-    }
+    .pdf-sync-table td.col-arr { width: 18px; min-width: 18px; max-width: 18px; }
     .pdf-sync-table th.col-usa,
-    .pdf-sync-table td.col-usa {
-      width: 17px;
-      min-width: 17px;
-      max-width: 17px;
-    }
+    .pdf-sync-table td.col-usa { width: 17px; min-width: 17px; max-width: 17px; }
 
     .pdf-sync-table td.cell-mark {
       font-size: 7.5px;
@@ -662,7 +657,7 @@
       grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 8px;
       margin-top: 6px;
-      font-size: 7.3px;
+      font-size: 7.8px;
       font-weight: 700;
     }
     .pdf-footer-line {
@@ -672,20 +667,6 @@
       justify-content: space-between;
       gap: 4px;
       white-space: nowrap;
-    }
-    .pdf-footer-totals {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr 1fr;
-      gap: 8px;
-      margin-top: 6px;
-      font-size: 7.8px;
-      font-weight: 700;
-    }
-    .pdf-footer-line {
-      border-bottom: 1px solid var(--line);
-      padding-bottom: 2px;
-      display: flex;
-      justify-content: space-between;
     }
 
     @media print {
@@ -726,7 +707,6 @@
   </style>
 </head>
 <body class="bg-battery-mosaic">
-  <!-- Interfaz móvil principal (sin vista previa embebida) -->
   <div id="app-shell">
     <header class="brand-header">
       <div class="brand-logo">
@@ -788,17 +768,31 @@
     <section class="card">
       <h2 class="card-title">
         Retiradas almacén <span class="badge" id="retiradas-total-badge">0 ud.</span>
-        <button type="button" class="btn btn-outline" id="btn-add-retirada" style="padding:4px 8px;font-size:0.7rem;">+ Línea</button>
       </h2>
-      <div id="retiradas-list"></div>
+      <div class="stock-row">
+        <select id="ret-select"></select>
+        <input type="number" id="ret-qty" inputmode="numeric" min="1" value="1" />
+        <button type="button" class="btn btn-outline" id="btn-ret-add">+</button>
+      </div>
+      <div id="ret-draft-list"></div>
+      <button type="button" class="btn btn-primary" id="btn-ret-save" style="width:100%;margin-top:6px;">
+        Guardar retiradas
+      </button>
 
-      <hr style="border:none;border-top:1px solid var(--border-soft);margin:9px 0;" />
+      <hr style="border:none;border-top:1px solid var(--border-soft);margin:10px 0;" />
 
       <h2 class="card-title">
         Dejadas en almacén <span class="badge" id="dejadas-total-badge">0 ud.</span>
-        <button type="button" class="btn btn-outline" id="btn-add-dejada" style="padding:4px 8px;font-size:0.7rem;">+ Línea</button>
       </h2>
-      <div id="dejadas-list"></div>
+      <div class="stock-row">
+        <select id="dej-select"></select>
+        <input type="number" id="dej-qty" inputmode="numeric" min="1" value="1" />
+        <button type="button" class="btn btn-outline" id="btn-dej-add">+</button>
+      </div>
+      <div id="dej-draft-list"></div>
+      <button type="button" class="btn btn-primary" id="btn-dej-save" style="width:100%;margin-top:6px;">
+        Guardar dejadas
+      </button>
     </section>
 
     <!-- Cierre de caja -->
@@ -822,15 +816,29 @@
           <input type="number" id="total-tpv" inputmode="decimal" step="0.01" value="0" />
         </div>
       </div>
-      <div class="summary-line"><span>Total Efectivo servicios:</span><strong id="sum-efectivo">0.00 €</strong></div>
-      <div class="summary-line"><span>Total Tarjeta servicios:</span><strong id="sum-tarjeta">0.00 €</strong></div>
-      <div class="summary-line total"><span>Saldo final caja:</span><strong id="sum-saldo-final">0.00 €</strong></div>
+      <div class="summary-line"><span>Total Efectivo servicios:</span><strong id="sum-efectivo">0 €</strong></div>
+      <div class="summary-line"><span>Total Tarjeta servicios:</span><strong id="sum-tarjeta">0 €</strong></div>
+      <div class="summary-line total"><span>Saldo final caja:</span><strong id="sum-saldo-final">0 €</strong></div>
     </section>
   </div>
 
   <!-- Barra inferior fija -->
   <div class="bottom-bar">
     <button type="button" class="btn btn-primary" id="btn-open-preview">Vista Previa / PDF</button>
+  </div>
+
+  <!-- Modal Confirmación Nueva Jornada -->
+  <div class="modal-backdrop centered" id="reset-modal">
+    <div class="modal-card">
+      <h3 style="margin:0 0 8px 0;font-size:0.95rem;">¿Reiniciar jornada?</h3>
+      <p style="margin:0 0 14px 0;font-size:0.8rem;color:var(--brand-gray-light);line-height:1.4;">
+        Se vaciarán los servicios, retiradas, dejadas y movimientos de caja de esta fecha. Se mantendrán los datos del instalador y la furgoneta.
+      </p>
+      <div style="display:flex;gap:8px;">
+        <button type="button" class="btn btn-outline" id="btn-cancel-reset" style="flex:1;">Cancelar</button>
+        <button type="button" class="btn btn-danger-soft" id="btn-confirm-reset" style="flex:1;padding:8px 11px;font-size:0.8rem;">Reiniciar</button>
+      </div>
+    </div>
   </div>
 
   <!-- Modal Añadir/Editar Servicio -->
@@ -843,6 +851,7 @@
         <div class="checks-row">
           <label><input type="checkbox" id="chk-asistencia" /> Asistencia</label>
           <label><input type="checkbox" id="chk-adital" /> ADITAL</label>
+          <label><input type="checkbox" id="chk-garantia" /> Garantía</label>
           <label><input type="checkbox" id="chk-neumatico" /> Neumático</label>
           <label><input type="checkbox" id="chk-solo-arranque" /> Solo arranque</label>
           <label><input type="checkbox" id="chk-usada-entregada" /> Usada entregada</label>
@@ -966,14 +975,14 @@
               <th class="col-exp">Expediente</th>
               <th class="col-asis vertical-text">Asist.</th>
               <th class="col-mat">Matrícula</th>
-            <th class="col-mar">Marca</th>
-            <th class="col-mod">Modelo COCHE</th>
-            <th class="pdf-divider-col"></th>
-            <th class="col-arr vertical-text">Arranque</th>
-            <th class="col-bat">Modelo BATERÍA</th>
-            <th class="col-efe">Efectivo</th>
-            <th class="col-tar">Tarjeta</th>
-            <th class="col-usa vertical-text">Usada</th>
+              <th class="col-mar">Marca</th>
+              <th class="col-mod">Modelo COCHE</th>
+              <th class="pdf-divider-col"></th>
+              <th class="col-arr vertical-text">Arranque</th>
+              <th class="col-bat">Modelo BATERÍA</th>
+              <th class="col-efe">Efectivo</th>
+              <th class="col-tar">Tarjeta</th>
+              <th class="col-usa vertical-text">Usada</th>
             </tr>
           </thead>
           <tbody id="pdf-sync-tbody"></tbody>
@@ -997,21 +1006,21 @@
             <table class="pdf-cash-table">
               <tr>
                 <td style="font-weight:700;">TOTALES</td>
-                <td class="cell-right nowrap" id="p-tot-efe">0.00 €</td>
-                <td class="cell-right nowrap" id="p-tot-tar">0.00 €</td>
+                <td class="cell-right nowrap" id="p-tot-efe">0 €</td>
+                <td class="cell-right nowrap" id="p-tot-tar">0 €</td>
                 <td class="cell-center" id="p-tot-usa">0</td>
               </tr>
               <tr>
                 <td colspan="3">SALDO CAJA ANTERIOR</td>
-                <td class="cell-right nowrap" id="p-saldo-ant">0.00 €</td>
+                <td class="cell-right nowrap" id="p-saldo-ant">0 €</td>
               </tr>
               <tr>
                 <td colspan="3">INGRESADO BANCO</td>
-                <td class="cell-right nowrap" id="p-banco">0.00 €</td>
+                <td class="cell-right nowrap" id="p-banco">0 €</td>
               </tr>
               <tr>
                 <td colspan="3" style="font-weight:700;">SALDO FINAL CAJA</td>
-                <td class="cell-right nowrap" style="font-weight:700;" id="p-saldo-fin">0.00 €</td>
+                <td class="cell-right nowrap" style="font-weight:700;" id="p-saldo-fin">0 €</td>
               </tr>
             </table>
           </div>
@@ -1021,14 +1030,50 @@
           <div class="pdf-footer-line"><span>TOTAL UNIDADES RETIRADAS</span><span id="p-sum-ret">0</span></div>
           <div class="pdf-footer-line"><span>TOTAL UNIDADES DEJADAS</span><span id="p-sum-dej">0</span></div>
           <div class="pdf-footer-line"><span>USADAS ENTREGADAS ALMACÉN</span><span id="p-sum-usa">0</span></div>
-          <div class="pdf-footer-line"><span>TOTAL TICKET TPV</span><span class="nowrap" id="p-sum-tpv">0.00 €</span></div>
+          <div class="pdf-footer-line"><span>TOTAL TICKET TPV</span><span class="nowrap" id="p-sum-tpv">0 €</span></div>
         </div>
       </div>
     </div>
   </div>
 
   <script>
-    // Catálogo de vehículos (Coche / Moto) tomado de index_2.html
+    // Generar icono PNG 512x512 y manifiesto PWA dinámicamente
+    (function setupPWA() {
+      const svgIcon = `<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+        <rect width="512" height="512" rx="108" fill="#84bd00"/>
+        <rect x="136" y="118" width="76" height="46" rx="14" fill="#ffffff"/>
+        <rect x="300" y="118" width="76" height="46" rx="14" fill="#ffffff"/>
+        <rect x="84" y="156" width="344" height="244" rx="36" fill="#ffffff"/>
+        <path d="M330 222c-3-9-11-15-21-15H203c-10 0-18 6-21 15l-24 68v96c0 8 7 15 15 15h16c8 0 15-7 15-15v-14h104v14c0 8 7 15 15 15h16c8 0 15-7 15-15v-96l-24-68zM198 332c-12 0-22-10-22-22s10-22 22-22 22 10 22 22-10 22-22 22zm116 0c-12 0-22-10-22-22s10-22 22-22 22 10 22 22-10 22-22 22zM186 274l20-52h100l20 52H186z" fill="#4d4d4d"/>
+      </svg>`;
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = 512;
+        canvas.height = 512;
+        canvas.getContext("2d").drawImage(img, 0, 0, 512, 512);
+        const pngUrl = canvas.toDataURL("image/png");
+        const appleIcon = document.getElementById("apple-touch-icon");
+        if (appleIcon) appleIcon.href = pngUrl;
+        const manifest = {
+          name: "Hoja de Venta — bateriasadomicilio.es",
+          short_name: "Hoja de Venta",
+          start_url: "./",
+          display: "standalone",
+          background_color: "#f4f7f2",
+          theme_color: "#84bd00",
+          icons: [
+            { src: pngUrl, sizes: "512x512", type: "image/png", purpose: "any maskable" }
+          ]
+        };
+        const blob = new Blob([JSON.stringify(manifest)], { type: "application/manifest+json" });
+        const manifestLink = document.getElementById("pwa-manifest");
+        if (manifestLink) manifestLink.href = URL.createObjectURL(blob);
+      };
+      img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svgIcon);
+    })();
+
+    // Catálogo de vehículos (Coche / Moto)
     const VEHICLE_CATALOG = {
       Coche: {
         'Abarth': ['500', '500C', '500e', '595', '600e', '695', 'Grande Punto', 'Punto Evo', '124 Spider'],
@@ -1131,8 +1176,11 @@
       }
     };
 
-    // Catálogo completo de baterías coche y moto
+    // Catálogo de baterías coche y moto (con DESPLAZAMIENTO en mayúsculas)
     const BATTERY_CATALOG = {
+      "Coche — OTROS": [
+        { label: "DESPLAZAMIENTO — 30€", price: 30 }
+      ],
       "Coche — BANNER": [
         { label: "P4523 (B24) — 125€", price: 125 },
         { label: "P4524 (B24X) — 125€", price: 125 }
@@ -1264,6 +1312,9 @@
         { label: "DE 38 EFB ASIA / YBX7054 (B20) — 135€", price: 135 },
         { label: "YBX7055 (B19X) — 165€", price: 165 }
       ],
+      "Moto — OTROS": [
+        { label: "DESPLAZAMIENTO — 30€", price: 30 }
+      ],
       "Moto — BANNER": [
         { label: "BETX 14 (GYZ16H) — 165€", price: 165 },
         { label: "BETX 14L (GYZ16HL) — 165€", price: 165 },
@@ -1353,29 +1404,133 @@
       ]
     };
 
-    const STORAGE_KEY = "bateriasadomicilio_hoja_ventas_v3";
+    const STORAGE_KEY_PREFIX = "bateriasadomicilio_hoja_ventas_day_";
+    const ACTIVE_DAY_KEY = "bateriasadomicilio_hoja_ventas_active_day";
     const todayStr = () => new Date().toISOString().slice(0, 10);
     const currentYear = () => new Date().getFullYear();
 
-    function defaultState(date = todayStr(), keepMeta = null) {
+    let retiradasDraft = [];
+    let dejadasDraft = [];
+
+    function dayStorageKey(date) {
+      return `${STORAGE_KEY_PREFIX}${date}`;
+    }
+
+    function defaultState(date = todayStr(), keepMeta = null, initialSaldoAnterior = 0) {
       return {
         day: date,
-        meta: keepMeta || {
-          fecha: date,
-          instalador: "",
-          matriculaFurgoneta: "",
-          kmFinales: ""
-        },
+        meta: keepMeta
+          ? { ...keepMeta, fecha: date }
+          : {
+              fecha: date,
+              instalador: "",
+              matriculaFurgoneta: "",
+              kmFinales: ""
+            },
         services: [],
         retiradas: [],
         dejadas: [],
         caja: {
-          saldoAnterior: 0,
+          saldoAnterior: initialSaldoAnterior,
           ingresadoBanco: 0,
           usadasAlmacen: 0,
           totalTpv: 0
         }
       };
+    }
+
+    function computeFinalCash(dayState) {
+      const totalEfe = (dayState.services || []).reduce((acc, s) => acc + (Number(s.efectivo) || 0), 0);
+      const saldoAnt = Number(dayState.caja?.saldoAnterior) || 0;
+      const banco = Number(dayState.caja?.ingresadoBanco) || 0;
+      return saldoAnt + totalEfe - banco;
+    }
+
+    function findPreviousDayClosingCash(targetDate) {
+      try {
+        const dates = [];
+        for (let i = 0; i < localStorage.length; i++) {
+          const k = localStorage.key(i);
+          if (k && k.startsWith(STORAGE_KEY_PREFIX)) {
+            const d = k.slice(STORAGE_KEY_PREFIX.length);
+            if (d < targetDate) dates.push(d);
+          }
+        }
+        dates.sort();
+        if (!dates.length) return 0;
+        const prevDate = dates[dates.length - 1];
+        const raw = localStorage.getItem(dayStorageKey(prevDate));
+        if (!raw) return 0;
+        return computeFinalCash(JSON.parse(raw));
+      } catch {
+        return 0;
+      }
+    }
+
+    function loadDayState(date, keepMeta = null) {
+      try {
+        const raw = localStorage.getItem(dayStorageKey(date));
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          return {
+            ...defaultState(date),
+            ...parsed,
+            meta: { ...defaultState(date).meta, ...(parsed.meta || {}), fecha: date },
+            caja: { ...defaultState(date).caja, ...(parsed.caja || {}) },
+            services: Array.isArray(parsed.services) ? parsed.services : [],
+            retiradas: Array.isArray(parsed.retiradas) ? parsed.retiradas : [],
+            dejadas: Array.isArray(parsed.dejadas) ? parsed.dejadas : []
+          };
+        }
+      } catch {
+        // Ignorar errores de parseo
+      }
+      const prevSaldo = findPreviousDayClosingCash(date);
+      return defaultState(date, keepMeta, prevSaldo);
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(dayStorageKey(state.day), JSON.stringify(state));
+        localStorage.setItem(ACTIVE_DAY_KEY, state.day);
+      } catch {
+        // Ignorar errores de almacenamiento
+      }
+    }
+
+    let state = (function initInitialState() {
+      try {
+        const lastActive = localStorage.getItem(ACTIVE_DAY_KEY) || todayStr();
+        return loadDayState(lastActive);
+      } catch {
+        return defaultState();
+      }
+    })();
+
+    function switchToDate(nuevaFecha) {
+      if (!nuevaFecha) return;
+      saveState();
+      const keepMeta = { ...state.meta };
+      state = loadDayState(nuevaFecha, keepMeta);
+      retiradasDraft = [];
+      dejadasDraft = [];
+      saveState();
+      hydrateForm();
+      renderServices();
+      renderWarehouseDrafts();
+      updateTotals();
+    }
+
+    function stripPrice(label) {
+      return (label || "").replace(/\s*—\s*\d+€\s*$/, "").trim();
+    }
+
+    function findBatteryPrice(label) {
+      for (const group of Object.values(BATTERY_CATALOG)) {
+        const found = group.find((b) => b.label === label);
+        if (found) return found.price;
+      }
+      return null;
     }
 
     function populateBatterySelect(selectEl, includePrice = true, selectedValue = "", vehicleTipo = "Coche") {
@@ -1440,69 +1595,16 @@
       return document.getElementById("btn-veh-moto").classList.contains("active") ? "Moto" : "Coche";
     }
 
-    let state = loadState();
-
-    function loadState() {
-      try {
-        const raw = localStorage.getItem(STORAGE_KEY);
-        if (!raw) return defaultState();
-        const parsed = JSON.parse(raw);
-        return {
-          ...defaultState(parsed.day || todayStr()),
-          ...parsed,
-          meta: { ...defaultState().meta, ...(parsed.meta || {}) },
-          caja: { ...defaultState().caja, ...(parsed.caja || {}) }
-        };
-      } catch {
-        return defaultState();
-      }
-    }
-
-    function saveState() {
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-      } catch {
-        // Ignorar errores de almacenamiento si el entorno bloquea localStorage
-      }
-    }
-
-    function stripPrice(label) {
-      return (label || "").replace(/\s*—\s*\d+€\s*$/, "").trim();
-    }
-
-    function findBatteryPrice(label) {
-      for (const group of Object.values(BATTERY_CATALOG)) {
-        const found = group.find((b) => b.label === label);
-        if (found) return found.price;
-      }
-      return null;
-    }
-
-    function populateBatterySelect(selectEl, includePrice = true, selectedValue = "") {
-      selectEl.innerHTML = `<option value="">— Seleccionar batería —</option>`;
-      for (const [groupName, items] of Object.entries(BATTERY_CATALOG)) {
-        const og = document.createElement("optgroup");
-        og.label = groupName;
-        for (const item of items) {
-          const opt = document.createElement("option");
-          const val = includePrice ? item.label : stripPrice(item.label);
-          opt.value = val;
-          opt.textContent = val;
-          if (val === selectedValue) opt.selected = true;
-          og.appendChild(opt);
-        }
-        selectEl.appendChild(og);
-      }
-    }
-
+    // Sin decimales y con símbolo €
     function formatEur(n) {
-      return `${(Number(n) || 0).toFixed(2)} €`;
+      return `${Math.round(Number(n) || 0)} €`;
     }
 
     function formatExpedienteApp(srv) {
       const exp = (srv.expediente || "").trim();
       if (srv.asistencia) return `A ${currentYear()} ${exp}`.trim();
       if (srv.adital) return `20270${exp}`;
+      if (srv.garantia) return `GAR 20270${exp}`;
       return exp;
     }
 
@@ -1510,6 +1612,7 @@
       const exp = (srv.expediente || "").trim();
       if (srv.asistencia) return `A ${currentYear()}/${exp}`;
       if (srv.adital) return `20270${exp}`;
+      if (srv.garantia) return `GAR 20270${exp}`;
       return exp;
     }
 
@@ -1541,6 +1644,7 @@
         const tags = [
           s.asistencia ? "ASISTENCIA" : "",
           s.adital ? "ADITAL" : "",
+          s.garantia ? "GARANTÍA" : "",
           s.neumatico ? "NEUMÁTICO" : "",
           s.soloArranque ? "SOLO ARRANQUE" : "",
           s.usadaEntregada ? "USADA" : ""
@@ -1553,7 +1657,7 @@
               <span>${formatEur((Number(s.efectivo) || 0) + (Number(s.tarjeta) || 0))}</span>
             </div>
             <div class="service-item-meta">
-              ${[s.tipoVehiculo, s.marca, s.modeloCoche, s.modeloBateria].filter(Boolean).join(" · ")}
+              ${[s.tipoVehiculo, s.marca, s.modeloCoche, stripPrice(s.modeloBateria)].filter(Boolean).join(" · ")}
               ${tags ? `<br><strong>${tags}</strong>` : ""}
             </div>
             <div class="service-item-actions">
@@ -1565,52 +1669,99 @@
       }).join("");
     }
 
-    function renderStockList(containerId, arr, keyName) {
-      const container = document.getElementById(containerId);
-      container.innerHTML = "";
-      arr.forEach((item, idx) => {
-        const row = document.createElement("div");
-        row.className = "stock-row";
+    function initWarehouseUI() {
+      const retSel = document.getElementById("ret-select");
+      const dejSel = document.getElementById("dej-select");
+      if (!retSel || !dejSel) return;
 
-        const sel = document.createElement("select");
-        populateBatterySelect(sel, false, item.modelo);
-        sel.addEventListener("change", () => {
-          state[keyName][idx].modelo = sel.value;
-          saveState();
-          updateTotals();
-        });
+      const addAllNoPrice = (sel) => {
+        sel.innerHTML = `<option value="">— Seleccionar batería —</option>`;
+        for (const [groupName, items] of Object.entries(BATTERY_CATALOG)) {
+          const filtered = items.filter((item) => !item.label.toUpperCase().includes("DESPLAZAMIENTO"));
+          if (!filtered.length) continue;
+          const og = document.createElement("optgroup");
+          og.label = groupName;
+          for (const item of filtered) {
+            const opt = document.createElement("option");
+            const val = stripPrice(item.label);
+            opt.value = val;
+            opt.textContent = val;
+            og.appendChild(opt);
+          }
+          sel.appendChild(og);
+        }
+      };
 
-        const qty = document.createElement("input");
-        qty.type = "number";
-        qty.inputMode = "numeric";
-        qty.min = "0";
-        qty.value = item.cantidad ?? 1;
-        qty.addEventListener("input", () => {
-          state[keyName][idx].cantidad = Number(qty.value) || 0;
-          saveState();
-          updateTotals();
-        });
+      addAllNoPrice(retSel);
+      addAllNoPrice(dejSel);
 
-        const del = document.createElement("button");
-        del.type = "button";
-        del.className = "btn btn-danger-soft";
-        del.textContent = "×";
-        del.addEventListener("click", () => {
-          state[keyName].splice(idx, 1);
-          saveState();
-          renderStock();
-          updateTotals();
-        });
+      document.getElementById("btn-ret-add").onclick = () => {
+        const modelo = retSel.value;
+        const cantidad = Math.max(1, Number(document.getElementById("ret-qty").value) || 1);
+        if (!modelo) return;
+        retiradasDraft.push({ modelo, cantidad });
+        retSel.value = "";
+        document.getElementById("ret-qty").value = "1";
+        renderWarehouseDrafts();
+      };
 
-        row.append(sel, qty, del);
-        container.appendChild(row);
-      });
+      document.getElementById("btn-dej-add").onclick = () => {
+        const modelo = dejSel.value;
+        const cantidad = Math.max(1, Number(document.getElementById("dej-qty").value) || 1);
+        if (!modelo) return;
+        dejadasDraft.push({ modelo, cantidad });
+        dejSel.value = "";
+        document.getElementById("dej-qty").value = "1";
+        renderWarehouseDrafts();
+      };
+
+      document.getElementById("btn-ret-save").onclick = () => {
+        if (!retiradasDraft.length) return;
+        state.retiradas.push(...retiradasDraft);
+        retiradasDraft = [];
+        saveState();
+        renderWarehouseDrafts();
+        updateTotals();
+      };
+
+      document.getElementById("btn-dej-save").onclick = () => {
+        if (!dejadasDraft.length) return;
+        state.dejadas.push(...dejadasDraft);
+        dejadasDraft = [];
+        saveState();
+        renderWarehouseDrafts();
+        updateTotals();
+      };
+
+      renderWarehouseDrafts();
     }
 
-    function renderStock() {
-      renderStockList("retiradas-list", state.retiradas, "retiradas");
-      renderStockList("dejadas-list", state.dejadas, "dejadas");
+    function renderWarehouseDrafts() {
+      const paint = (containerId, arr) => {
+        const el = document.getElementById(containerId);
+        if (!el) return;
+        el.innerHTML = arr.map((item, i) => `
+          <div class="stock-row" style="margin-top:5px;">
+            <span style="font-size:0.78rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${stripPrice(item.modelo)}</span>
+            <input type="number" inputmode="numeric" min="1" value="${item.cantidad}" onchange="updateDraftQty('${containerId}', ${i}, this.value)" />
+            <button type="button" class="btn btn-danger-soft" onclick="removeDraftItem('${containerId}', ${i})">×</button>
+          </div>
+        `).join("");
+      };
+      paint("ret-draft-list", retiradasDraft);
+      paint("dej-draft-list", dejadasDraft);
     }
+
+    window.updateDraftQty = (containerId, idx, val) => {
+      const target = containerId === "ret-draft-list" ? retiradasDraft : dejadasDraft;
+      if (target[idx]) target[idx].cantidad = Math.max(1, Number(val) || 1);
+    };
+
+    window.removeDraftItem = (containerId, idx) => {
+      const target = containerId === "ret-draft-list" ? retiradasDraft : dejadasDraft;
+      target.splice(idx, 1);
+      renderWarehouseDrafts();
+    };
 
     function updateTotals() {
       const totalEfe = state.services.reduce((acc, s) => acc + (Number(s.efectivo) || 0), 0);
@@ -1632,6 +1783,7 @@
     function syncExpedientePrefix() {
       const isAsis = document.getElementById("chk-asistencia").checked;
       const isAdital = document.getElementById("chk-adital").checked;
+      const isGar = document.getElementById("chk-garantia").checked;
       const tag = document.getElementById("exp-prefix");
       const input = document.getElementById("srv-expediente");
 
@@ -1645,6 +1797,10 @@
         input.placeholder = "0000001";
       } else if (isAdital) {
         tag.textContent = "20270";
+        tag.classList.add("visible");
+        input.placeholder = "000000";
+      } else if (isGar) {
+        tag.textContent = "GAR 20270";
         tag.classList.add("visible");
         input.placeholder = "000000";
       }
@@ -1689,6 +1845,7 @@
       document.getElementById("modal-service-title").textContent = srv ? "Editar servicio" : "Nuevo servicio";
       document.getElementById("chk-asistencia").checked = !!srv?.asistencia;
       document.getElementById("chk-adital").checked = !!srv?.adital;
+      document.getElementById("chk-garantia").checked = !!srv?.garantia;
       document.getElementById("chk-neumatico").checked = !!srv?.neumatico;
       document.getElementById("chk-solo-arranque").checked = !!srv?.soloArranque;
       document.getElementById("chk-usada-entregada").checked = !!srv?.usadaEntregada;
@@ -1749,7 +1906,7 @@
           const tarTxt = Number(s.tarjeta) > 0 ? formatEur(s.tarjeta) : "";
           rightCells = `
             <td class="cell-mark">${s.soloArranque ? "X" : ""}</td>
-            <td>${s.modeloBateria || ""}</td>
+            <td>${stripPrice(s.modeloBateria || "")}</td>
             <td class="cell-right nowrap">${efeTxt}</td>
             <td class="cell-right nowrap">${tarTxt}</td>
             <td class="cell-mark">${s.usadaEntregada ? "X" : ""}</td>
@@ -1805,18 +1962,9 @@
       document.getElementById("p-sum-tpv").textContent = formatEur(tpv);
     }
 
+    // Event Listeners
     document.getElementById("fecha-jornada").addEventListener("change", (e) => {
-      const nuevaFecha = e.target.value || todayStr();
-      if (nuevaFecha !== state.day) {
-        state = defaultState(nuevaFecha);
-      } else {
-        state.meta.fecha = nuevaFecha;
-      }
-      saveState();
-      hydrateForm();
-      renderServices();
-      renderStock();
-      updateTotals();
+      switchToDate(e.target.value || todayStr());
     });
 
     document.getElementById("instalador").addEventListener("input", (e) => {
@@ -1847,27 +1995,25 @@
     });
 
     document.getElementById("btn-nueva-jornada").addEventListener("click", () => {
+      document.getElementById("reset-modal").classList.add("open");
+    });
+
+    document.getElementById("btn-cancel-reset").addEventListener("click", () => {
+      document.getElementById("reset-modal").classList.remove("open");
+    });
+
+    document.getElementById("btn-confirm-reset").addEventListener("click", () => {
       const keepMeta = { ...state.meta };
-      state = defaultState(state.day, keepMeta);
+      const prevSaldo = findPreviousDayClosingCash(state.day);
+      state = defaultState(state.day, keepMeta, prevSaldo);
+      retiradasDraft = [];
+      dejadasDraft = [];
       saveState();
       hydrateForm();
       renderServices();
-      renderStock();
+      renderWarehouseDrafts();
       updateTotals();
-    });
-
-    document.getElementById("btn-add-retirada").addEventListener("click", () => {
-      state.retiradas.push({ modelo: "", cantidad: 1 });
-      saveState();
-      renderStock();
-      updateTotals();
-    });
-
-    document.getElementById("btn-add-dejada").addEventListener("click", () => {
-      state.dejadas.push({ modelo: "", cantidad: 1 });
-      saveState();
-      renderStock();
-      updateTotals();
+      document.getElementById("reset-modal").classList.remove("open");
     });
 
     document.getElementById("btn-open-service").addEventListener("click", () => openServiceModal(null));
@@ -1890,8 +2036,7 @@
 
     document.getElementById("srv-marca").addEventListener("change", (e) => {
       const tipo = getCurrentVehicleTipo();
-      const marca = e.target.value;
-      populateVehicleModels(tipo, marca, "");
+      populateVehicleModels(tipo, e.target.value, "");
       document.getElementById("srv-modelo-manual").value = "";
       syncVehicleManualInputs();
     });
@@ -1902,12 +2047,26 @@
     });
 
     document.getElementById("chk-asistencia").addEventListener("change", (e) => {
-      if (e.target.checked) document.getElementById("chk-adital").checked = false;
+      if (e.target.checked) {
+        document.getElementById("chk-adital").checked = false;
+        document.getElementById("chk-garantia").checked = false;
+      }
       syncExpedientePrefix();
     });
 
     document.getElementById("chk-adital").addEventListener("change", (e) => {
-      if (e.target.checked) document.getElementById("chk-asistencia").checked = false;
+      if (e.target.checked) {
+        document.getElementById("chk-asistencia").checked = false;
+        document.getElementById("chk-garantia").checked = false;
+      }
+      syncExpedientePrefix();
+    });
+
+    document.getElementById("chk-garantia").addEventListener("change", (e) => {
+      if (e.target.checked) {
+        document.getElementById("chk-asistencia").checked = false;
+        document.getElementById("chk-adital").checked = false;
+      }
       syncExpedientePrefix();
     });
 
@@ -1934,6 +2093,7 @@
         tipoVehiculo,
         asistencia: document.getElementById("chk-asistencia").checked,
         adital: document.getElementById("chk-adital").checked,
+        garantia: document.getElementById("chk-garantia").checked,
         neumatico: document.getElementById("chk-neumatico").checked,
         soloArranque: document.getElementById("chk-solo-arranque").checked,
         usadaEntregada: document.getElementById("chk-usada-entregada").checked,
@@ -1973,52 +2133,11 @@
       window.print();
     });
 
+    // Arranque inicial
     hydrateForm();
     renderServices();
-    renderStock();
+    initWarehouseUI();
     updateTotals();
-
-    // Generación dinámica de icono PNG y manifiesto PWA para instalación en móvil/escritorio
-    (function setupPWA() {
-      const iconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#ffffff"/><rect x="136" y="118" width="66" height="46" rx="12" fill="#84bd00"/><rect x="310" y="118" width="66" height="46" rx="12" fill="#ffffff" stroke="#84bd00" stroke-width="16"/><rect x="84" y="158" width="344" height="236" rx="40" fill="#84bd00"/><g transform="translate(148,168) scale(9)" fill="#000000"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></g></svg>`;
-      const svgDataUrl = `data:image/svg+xml,${encodeURIComponent(iconSvg)}`;
-
-      try {
-        const canvas = document.createElement("canvas");
-        canvas.width = 512;
-        canvas.height = 512;
-        const ctx = canvas.getContext("2d");
-        const img = new Image();
-        img.onload = () => {
-          ctx.drawImage(img, 0, 0, 512, 512);
-          const pngUrl = canvas.toDataURL("image/png");
-          const appleIcon = document.getElementById("apple-touch-icon");
-          if (appleIcon) appleIcon.href = pngUrl;
-
-          const manifest = {
-            name: "Hoja de Ventas — bateriasadomicilio.es",
-            short_name: "Baterías",
-            description: "Parte diario de cambio de batería",
-            start_url: window.location.href,
-            display: "standalone",
-            background_color: "#f3f5f2",
-            theme_color: "#84bd00",
-            icons: [
-              { src: pngUrl, sizes: "512x512", type: "image/png", purpose: "any maskable" },
-              { src: svgDataUrl, sizes: "any", type: "image/svg+xml" }
-            ]
-          };
-          const blob = new Blob([JSON.stringify(manifest)], { type: "application/manifest+json" });
-          const link = document.createElement("link");
-          link.rel = "manifest";
-          link.href = URL.createObjectURL(blob);
-          document.head.appendChild(link);
-        };
-        img.src = svgDataUrl;
-      } catch (err) {
-        console.warn("No se pudo generar el manifiesto PWA:", err);
-      }
-    })();
   </script>
 </body>
 </html>
