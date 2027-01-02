@@ -8,16 +8,17 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="Hoja de Venta" />
   <meta name="mobile-web-app-capable" content="yes" />
-  <title>Hoja de Venta</title>
+  <title>Hoja de Venta — bateriasadomicilio.es</title>
 
   <!-- Favicon SVG dinámico -->
   <link id="app-favicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='108' fill='%2384bd00'/%3E%3Crect x='136' y='118' width='76' height='46' rx='14' fill='%23ffffff'/%3E%3Crect x='300' y='118' width='76' height='46' rx='14' fill='%23ffffff'/%3E%3Crect x='84' y='156' width='344' height='244' rx='36' fill='%23ffffff'/%3E%3Cpath d='M330 222c-3-9-11-15-21-15H203c-10 0-18 6-21 15l-24 68v96c0 8 7 15 15 15h16c8 0 15-7 15-15v-14h104v14c0 8 7 15 15 15h16c8 0 15-7 15-15v-96l-24-68zM198 332c-12 0-22-10-22-22s10-22 22-22 22 10 22 22-10 22-22 22zm116 0c-12 0-22-10-22-22s10-22 22-22 22 10 22 22-10 22-22 22zM186 274l20-52h100l20 52H186z' fill='%234d4d4d'/%3E%3C/svg%3E" />
   <link id="apple-touch-icon" rel="apple-touch-icon" href="" />
   <link id="pwa-manifest" rel="manifest" href="" />
 
+  <!-- Tipografía Montserrat -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <style>
     :root {
@@ -29,10 +30,18 @@
       --border-soft: #d9e0d5;
       --danger: #dc2626;
       --line: #374151;
-      --font-brand: "Rubik", "Nunito", "Arial Rounded MT Bold", system-ui, -apple-system, sans-serif;
+      --font-brand: "Montserrat", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
 
-    html, body, *, *::before, *::after, input, button, select, textarea {
+    html,
+    body,
+    *,
+    *::before,
+    *::after,
+    input,
+    button,
+    select,
+    textarea {
       box-sizing: border-box;
       -webkit-tap-highlight-color: transparent;
       font-family: var(--font-brand);
@@ -83,7 +92,6 @@
       gap: 8px;
       box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
       margin-bottom: 10px;
-      overflow: visible;
     }
 
     .brand-logo {
@@ -91,7 +99,6 @@
       align-items: center;
       gap: 8px;
       min-width: 0;
-      overflow: visible;
     }
     .brand-logo-box {
       width: 36px;
@@ -133,18 +140,18 @@
       display: block;
     }
     .brand-logo-text {
-      font-family: "Nunito", "Rubik", "Arial Rounded MT Bold", system-ui, sans-serif;
-      font-size: 1.12rem;
-      font-weight: 700;
+      font-size: 1.05rem;
+      font-weight: 800;
       letter-spacing: -0.03em;
       color: #4d4d4d;
       line-height: 1;
       white-space: nowrap;
-      font-variant-ligatures: none;
     }
-    .brand-logo-text .green { color: var(--brand-green); }
+    .brand-logo-text .green {
+      color: var(--brand-green);
+    }
     .brand-sub {
-      font-size: 0.625rem;
+      font-size: 0.62rem;
       font-weight: 600;
       color: #94a3b8;
       text-transform: uppercase;
@@ -153,9 +160,17 @@
       line-height: 1;
       white-space: nowrap;
     }
-    .pdf-header-meta .brand-logo-box { width: 34px; height: 26px; }
-    .pdf-header-meta .brand-logo-box svg { width: 18px; height: 18px; }
-    .pdf-header-meta .brand-logo-text { font-size: 1.06rem; }
+    .pdf-header-meta .brand-logo-box {
+      width: 34px;
+      height: 26px;
+    }
+    .pdf-header-meta .brand-logo-box svg {
+      width: 18px;
+      height: 18px;
+    }
+    .pdf-header-meta .brand-logo-text {
+      font-size: 1rem;
+    }
 
     .card {
       background: rgba(255, 255, 255, 0.96);
@@ -167,8 +182,8 @@
     }
 
     .card-title {
-      font-size: 0.78rem;
-      font-weight: 700;
+      font-size: 0.76rem;
+      font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.04em;
       color: var(--brand-gray);
@@ -182,7 +197,7 @@
     .badge {
       background: #eaf5d1;
       color: #4c6e00;
-      font-size: 0.7rem;
+      font-size: 0.68rem;
       font-weight: 700;
       padding: 2px 7px;
       border-radius: 999px;
@@ -195,27 +210,62 @@
       gap: 7px;
     }
 
-    label {
-      display: block;
-      font-size: 0.68rem;
-      font-weight: 600;
-      color: var(--brand-gray-light);
-      margin-bottom: 2px;
+    .date-display-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      width: 100%;
     }
-
-    input[type="text"], input[type="number"], input[type="date"], select {
+    .date-display-wrap input[type="date"] {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      cursor: pointer;
+      z-index: 2;
+    }
+    .date-display-fake {
       width: 100%;
       padding: 7px 8px;
       border: 1px solid #cbd5c7;
       border-radius: 8px;
-      font-size: 0.85rem;
+      font-size: 0.83rem;
+      color: var(--brand-gray);
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      pointer-events: none;
+    }
+
+    label {
+      display: block;
+      font-size: 0.67rem;
+      font-weight: 700;
+      color: var(--brand-gray-light);
+      margin-bottom: 2px;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="date"],
+    select {
+      width: 100%;
+      padding: 7px 8px;
+      border: 1px solid #cbd5c7;
+      border-radius: 8px;
+      font-size: 0.83rem;
       color: var(--brand-gray);
       background: #ffffff;
     }
 
-    input.uppercase-input { text-transform: uppercase; }
+    input.uppercase-input {
+      text-transform: uppercase;
+    }
 
-    input:focus, select:focus {
+    input:focus,
+    select:focus {
       outline: 2px solid rgba(132, 189, 0, 0.35);
       border-color: var(--brand-green);
     }
@@ -224,7 +274,7 @@
       border: none;
       border-radius: 9px;
       padding: 8px 11px;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 700;
       cursor: pointer;
       display: inline-flex;
@@ -233,15 +283,26 @@
       gap: 5px;
     }
 
-    .btn-primary { background: var(--brand-green); color: #ffffff; }
-    .btn-primary:active { background: var(--brand-green-dark); }
-    .btn-outline { background: #ffffff; color: var(--brand-gray); border: 1px solid #cbd5c7; }
+    .btn-primary {
+      background: var(--brand-green);
+      color: #ffffff;
+    }
+    .btn-primary:active {
+      background: var(--brand-green-dark);
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--brand-gray);
+      border: 1px solid #cbd5c7;
+    }
+
     .btn-danger-soft {
       background: #fef2f2;
       color: var(--danger);
       border: 1px solid #fecaca;
       padding: 5px 8px;
-      font-size: 0.74rem;
+      font-size: 0.72rem;
     }
 
     .service-item {
@@ -252,19 +313,23 @@
       margin-bottom: 7px;
       background: #fafcf9;
     }
+
     .service-item-top {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
       gap: 6px;
-      font-size: 0.81rem;
+      font-size: 0.79rem;
       font-weight: 700;
     }
+
     .service-item-meta {
-      font-size: 0.73rem;
+      font-size: 0.72rem;
       color: var(--brand-gray-light);
       margin-top: 3px;
+      line-height: 1.35;
     }
+
     .service-item-actions {
       display: flex;
       gap: 6px;
@@ -282,15 +347,16 @@
     .summary-line {
       display: flex;
       justify-content: space-between;
-      font-size: 0.79rem;
+      font-size: 0.78rem;
       padding: 3px 0;
     }
     .summary-line.total {
-      font-weight: 700;
-      font-size: 0.89rem;
+      font-weight: 800;
+      font-size: 0.88rem;
       border-top: 1px solid var(--border-soft);
       margin-top: 4px;
       padding-top: 6px;
+      color: var(--brand-green-dark);
     }
 
     .bottom-bar {
@@ -305,7 +371,12 @@
       padding: 9px 10px;
       z-index: 30;
     }
-    .bottom-bar .btn { width: 100%; padding: 11px; font-size: 0.89rem; }
+
+    .bottom-bar .btn {
+      width: 100%;
+      padding: 11px;
+      font-size: 0.88rem;
+    }
 
     .modal-backdrop {
       position: fixed;
@@ -316,8 +387,13 @@
       justify-content: center;
       z-index: 50;
     }
-    .modal-backdrop.open { display: flex; }
-    .modal-backdrop.centered { align-items: center; padding: 16px; }
+    .modal-backdrop.open {
+      display: flex;
+    }
+    .modal-backdrop.centered {
+      align-items: center;
+      padding: 16px;
+    }
 
     .modal-sheet {
       width: 100%;
@@ -349,22 +425,28 @@
       background: #eef5e1;
       color: #466600;
       font-weight: 700;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       padding: 0 8px;
       display: none;
       align-items: center;
       border-right: 1px solid #cbd5c7;
       white-space: nowrap;
     }
-    .prefix-tag.visible { display: flex; }
-    .prefix-group input { border: none; border-radius: 0; outline: none; }
+    .prefix-tag.visible {
+      display: flex;
+    }
+    .prefix-group input {
+      border: none;
+      border-radius: 0;
+      outline: none;
+    }
 
     .checks-row {
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
       margin: 8px 0;
-      font-size: 0.77rem;
+      font-size: 0.75rem;
       font-weight: 600;
     }
     .checks-row label {
@@ -388,7 +470,7 @@
       border: 1px solid #cbd5c7;
       background: #f8faf9;
       color: var(--brand-gray);
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       cursor: pointer;
       display: inline-flex;
@@ -401,9 +483,15 @@
       border-color: var(--brand-green);
       color: #3f5c00;
     }
-    .manual-field { display: none; margin-top: 5px; }
-    .manual-field.visible { display: block; }
+    .manual-field {
+      display: none;
+      margin-top: 5px;
+    }
+    .manual-field.visible {
+      display: block;
+    }
 
+    /* Vista Previa / PDF (A4 Horizontal) */
     #preview-modal {
       position: fixed;
       inset: 0;
@@ -412,7 +500,9 @@
       display: none;
       flex-direction: column;
     }
-    #preview-modal.open { display: flex; }
+    #preview-modal.open {
+      display: flex;
+    }
 
     .preview-toolbar {
       background: #ffffff;
@@ -438,7 +528,7 @@
       min-height: 200mm;
       background: #ffffff;
       color: #1f2937;
-      padding: 4mm 5mm;
+      padding: 5mm 6mm;
       box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
       font-size: 9px;
       display: flex;
@@ -452,7 +542,7 @@
       border-bottom: 2px solid var(--line);
       padding-top: 4px;
       padding-bottom: 5px;
-      margin-bottom: 5px;
+      margin-bottom: 6px;
       align-items: end;
     }
     .pdf-meta-box {
@@ -462,7 +552,7 @@
     }
     .pdf-meta-box strong {
       display: block;
-      font-size: 6.8px;
+      font-size: 6.6px;
       text-transform: uppercase;
       color: #4b5563;
     }
@@ -473,12 +563,13 @@
       border-collapse: collapse;
       table-layout: fixed;
     }
-    .pdf-sync-table th, .pdf-sync-table td {
+    .pdf-sync-table th,
+    .pdf-sync-table td {
       border: 1px solid var(--line);
-      padding: 4px 5px;
-      height: 29px;
-      line-height: 1.2;
-      font-size: 9px;
+      padding: 3px 4px;
+      height: 26px;
+      line-height: 1.15;
+      font-size: 8.4px;
       overflow: hidden;
       text-overflow: ellipsis;
       white-space: nowrap;
@@ -488,18 +579,18 @@
       background: #f3f4f6;
       font-weight: 700;
       text-align: center;
-      height: 26px;
-      font-size: 8px;
+      height: 24px;
+      font-size: 7.4px;
       letter-spacing: -0.01em;
     }
     .pdf-sync-table th.vertical-text {
       writing-mode: vertical-rl;
       transform: rotate(180deg);
       white-space: nowrap;
-      font-size: 6.4px;
+      font-size: 6.2px;
       line-height: 0.95;
-      height: 36px;
-      padding: 2px 1px;
+      height: 46px;
+      padding: 3px 1px;
       letter-spacing: -0.02em;
     }
     .pdf-divider-col {
@@ -509,59 +600,48 @@
       background: #ffffff !important;
       padding: 0 !important;
     }
-    .col-exp  { width: 16%; }
-    .col-asis { width: 16px; min-width: 16px; max-width: 16px; text-align: center; padding-left: 0 !important; padding-right: 0 !important; }
-    .col-mat  { width: 9.7%; }
-    .col-mar  { width: 9.7%; }
+
+    .col-exp  { width: 15.5%; }
+    .col-asis { width: 18px; min-width: 18px; max-width: 18px; text-align: center; padding-left: 0 !important; padding-right: 0 !important; }
+    .col-mat  { width: 9.2%; }
+    .col-mar  { width: 9.2%; }
     .col-mod  { width: 18.2%; }
     .col-arr  { width: 18px; min-width: 18px; max-width: 18px; text-align: center; padding-left: 0 !important; padding-right: 0 !important; }
-    .col-bat  { width: 20.4%; }
-    .col-efe  { width: 8%; text-align: right; }
-    .col-tar  { width: 8%; text-align: right; }
-    .col-usa  { width: 17px; min-width: 17px; max-width: 17px; text-align: center; padding-left: 0 !important; padding-right: 0 !important; }
-
-    .pdf-sync-table th.col-asis,
-    .pdf-sync-table td.col-asis { width: 16px; min-width: 16px; max-width: 16px; }
-    .pdf-sync-table th.col-arr,
-    .pdf-sync-table td.col-arr { width: 18px; min-width: 18px; max-width: 18px; }
-    .pdf-sync-table th.col-usa,
-    .pdf-sync-table td.col-usa { width: 17px; min-width: 17px; max-width: 17px; }
+    .col-bat  { width: 22%; }
+    .col-efe  { width: 7.7%; text-align: right; }
+    .col-tar  { width: 7.7%; text-align: right; }
+    .col-usa  { width: 18px; min-width: 18px; max-width: 18px; text-align: center; padding-left: 0 !important; padding-right: 0 !important; }
 
     .pdf-sync-table td.col-exp {
-      font-size: 8.2px;
+      font-size: 7.8px;
       font-weight: 500;
-      letter-spacing: -0.02em;
       white-space: normal !important;
       overflow: visible;
       text-overflow: clip;
       word-break: break-word;
-      line-height: 1.15;
-    }
-
-    .pdf-sync-table td.col-bat {
-      font-size: 8.4px;
-      font-weight: 500;
-      letter-spacing: -0.01em;
+      line-height: 1.12;
     }
 
     .pdf-sync-table td.cell-mark {
-      font-size: 7.8px;
+      font-size: 7.5px;
       font-weight: 800;
       text-align: center;
       padding-left: 0 !important;
       padding-right: 0 !important;
     }
+
     .pdf-sync-table tr.row-arranque td {
       height: 18px !important;
       padding-top: 1px !important;
       padding-bottom: 1px !important;
-      line-height: 1.1 !important;
-      font-size: 8px !important;
+      line-height: 1.05 !important;
+      font-size: 7.6px !important;
     }
 
     .cell-center { text-align: center; }
     .cell-right  { text-align: right; }
     .nowrap      { white-space: nowrap !important; }
+
     .cell-neumatico {
       text-align: center !important;
       font-weight: 700;
@@ -583,7 +663,7 @@
     }
     .pdf-box-title {
       font-weight: 700;
-      font-size: 7.4px;
+      font-size: 7.2px;
       text-transform: uppercase;
       border-bottom: 1px solid #9ca3af;
       margin-bottom: 3px;
@@ -611,7 +691,7 @@
       grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 8px;
       margin-top: 6px;
-      font-size: 7.8px;
+      font-size: 7.6px;
       font-weight: 700;
     }
     .pdf-footer-line {
@@ -624,14 +704,45 @@
     }
 
     @media print {
-      @page { size: A4 landscape; margin: 3mm; }
-      body { background: #ffffff !important; background-image: none !important; display: block; }
-      #app-shell, .bottom-bar, .modal-backdrop, .preview-toolbar { display: none !important; }
-      #preview-modal { position: static !important; display: block !important; background: #ffffff !important; }
-      .preview-scroll { padding: 0 !important; overflow: visible !important; display: block !important; }
-      .pdf-sheet { width: 100% !important; min-height: 204mm !important; padding: 0 !important; box-shadow: none !important; display: flex !important; flex-direction: column !important; }
-      .pdf-sync-table { flex: 1 1 auto !important; }
-      .pdf-sync-table tr { break-inside: avoid; }
+      @page {
+        size: A4 landscape;
+        margin: 3mm;
+      }
+      body {
+        background: #ffffff !important;
+        background-image: none !important;
+        display: block;
+      }
+      #app-shell,
+      .bottom-bar,
+      .modal-backdrop,
+      .preview-toolbar {
+        display: none !important;
+      }
+      #preview-modal {
+        position: static !important;
+        display: block !important;
+        background: #ffffff !important;
+      }
+      .preview-scroll {
+        padding: 0 !important;
+        overflow: visible !important;
+        display: block !important;
+      }
+      .pdf-sheet {
+        width: 100% !important;
+        min-height: 204mm !important;
+        padding: 0 !important;
+        box-shadow: none !important;
+        display: flex !important;
+        flex-direction: column !important;
+      }
+      .pdf-sync-table {
+        flex: 1 1 auto !important;
+      }
+      .pdf-sync-table tr {
+        break-inside: avoid;
+      }
     }
   </style>
 </head>
@@ -645,7 +756,9 @@
           </svg>
         </div>
         <div style="min-width:0;line-height:1;">
-          <div class="brand-logo-text">baterias<span class="green">a</span>domicilio<span class="green">.es</span></div>
+          <div class="brand-logo-text">
+            baterias<span class="green">a</span>domicilio<span class="green">.es</span>
+          </div>
           <div class="brand-sub">Hoja de Venta</div>
         </div>
       </div>
@@ -660,7 +773,13 @@
       <div class="grid-2">
         <div>
           <label for="fecha-jornada">Fecha</label>
-          <input type="date" id="fecha-jornada" />
+          <div class="date-display-wrap">
+            <div class="date-display-fake">
+              <span id="fecha-jornada-display">02/01/27</span>
+              <span style="font-size:0.78rem;opacity:0.65;">📅</span>
+            </div>
+            <input type="date" id="fecha-jornada" />
+          </div>
         </div>
         <div>
           <label for="instalador">Instalador</label>
@@ -681,7 +800,9 @@
     <section class="card">
       <h2 class="card-title">
         Servicios diarios <span class="badge" id="service-count-badge">0</span>
-        <button type="button" class="btn btn-primary" id="btn-open-service" style="padding:5px 9px;font-size:0.72rem;">+ Añadir</button>
+        <button type="button" class="btn btn-primary" id="btn-open-service" style="padding:5px 9px;font-size:0.72rem;">
+          + Añadir
+        </button>
       </h2>
       <div id="services-list"></div>
       <div id="empty-services" style="font-size:0.78rem;color:#737373;text-align:center;padding:8px 0;">
@@ -691,25 +812,33 @@
 
     <!-- Almacén -->
     <section class="card">
-      <h2 class="card-title">Retiradas almacén <span class="badge" id="retiradas-total-badge">0 ud.</span></h2>
+      <h2 class="card-title">
+        Retiradas almacén <span class="badge" id="retiradas-total-badge">0 ud.</span>
+      </h2>
       <div class="stock-row">
         <select id="ret-select"></select>
         <input type="number" id="ret-qty" inputmode="numeric" min="1" value="1" />
         <button type="button" class="btn btn-outline" id="btn-ret-add">+</button>
       </div>
       <div id="ret-draft-list"></div>
-      <button type="button" class="btn btn-primary" id="btn-ret-save" style="width:100%;margin-top:6px;">Guardar retiradas</button>
+      <button type="button" class="btn btn-primary" id="btn-ret-save" style="width:100%;margin-top:6px;">
+        Guardar retiradas
+      </button>
 
       <hr style="border:none;border-top:1px solid var(--border-soft);margin:10px 0;" />
 
-      <h2 class="card-title">Dejadas en almacén <span class="badge" id="dejadas-total-badge">0 ud.</span></h2>
+      <h2 class="card-title">
+        Dejadas en almacén <span class="badge" id="dejadas-total-badge">0 ud.</span>
+      </h2>
       <div class="stock-row">
         <select id="dej-select"></select>
         <input type="number" id="dej-qty" inputmode="numeric" min="1" value="1" />
         <button type="button" class="btn btn-outline" id="btn-dej-add">+</button>
       </div>
       <div id="dej-draft-list"></div>
-      <button type="button" class="btn btn-primary" id="btn-dej-save" style="width:100%;margin-top:6px;">Guardar dejadas</button>
+      <button type="button" class="btn btn-primary" id="btn-dej-save" style="width:100%;margin-top:6px;">
+        Guardar dejadas
+      </button>
     </section>
 
     <!-- Cierre de caja -->
@@ -765,11 +894,6 @@
       <form id="service-form">
         <input type="hidden" id="edit-service-id" />
 
-        <div class="vehicle-type-grid">
-          <button type="button" class="vehicle-type-btn active" id="btn-veh-coche" data-tipo="Coche">Coche</button>
-          <button type="button" class="vehicle-type-btn" id="btn-veh-moto" data-tipo="Moto">Moto</button>
-        </div>
-
         <div class="checks-row">
           <label><input type="checkbox" id="chk-adital" /> ADITAL</label>
           <label><input type="checkbox" id="chk-asistencia" /> Asistencia</label>
@@ -780,22 +904,8 @@
           <label><input type="checkbox" id="chk-usada-entregada" /> Usada entregada</label>
         </div>
 
-        <div class="grid-2" style="margin-bottom:7px;">
-          <div>
-            <label for="srv-expediente">Expediente</label>
-            <div class="prefix-group">
-              <span class="prefix-tag" id="exp-prefix"></span>
-              <input type="text" id="srv-expediente" placeholder="Nº expediente" />
-            </div>
-          </div>
-          <div>
-            <label for="srv-matricula">Matrícula</label>
-            <input type="text" id="srv-matricula" class="uppercase-input" placeholder="0000XXX" />
-          </div>
-        </div>
-
         <div id="asistencia-venta-wrap" style="display:none;margin-bottom:7px;padding:7px 8px;border:1px dashed #cbd5c7;border-radius:8px;background:#fafcf9;">
-          <label style="display:inline-flex;align-items:center;gap:6px;margin:0;color:var(--brand-gray);font-size:0.77rem;font-weight:600;cursor:pointer;">
+          <label style="display:inline-flex;align-items:center;gap:6px;margin:0;color:var(--brand-gray);font-size:0.77rem;font-weight:700;cursor:pointer;">
             <input type="checkbox" id="chk-asistencia-venta" style="width:14px;height:14px;accent-color:var(--brand-green);" />
             Venta
           </label>
@@ -804,6 +914,28 @@
             <div class="prefix-group">
               <span class="prefix-tag visible">20270</span>
               <input type="text" id="srv-expediente-venta" placeholder="000000" />
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-bottom:7px;">
+          <label for="srv-expediente">Expediente</label>
+          <div class="prefix-group">
+            <span class="prefix-tag" id="exp-prefix"></span>
+            <input type="text" id="srv-expediente" placeholder="Nº expediente" />
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-bottom:7px;">
+          <div>
+            <label for="srv-matricula">Matrícula</label>
+            <input type="text" id="srv-matricula" class="uppercase-input" placeholder="0000XXX" />
+          </div>
+          <div>
+            <label>Tipo de vehículo</label>
+            <div class="vehicle-type-grid" style="margin-bottom:0;">
+              <button type="button" class="vehicle-type-btn active" id="btn-veh-coche" data-tipo="Coche">🚗 Coche</button>
+              <button type="button" class="vehicle-type-btn" id="btn-veh-moto" data-tipo="Moto">🏍️ Moto</button>
             </div>
           </div>
         </div>
@@ -855,7 +987,7 @@
   <div id="preview-modal">
     <div class="preview-toolbar">
       <button type="button" class="btn btn-outline" id="btn-close-preview">Volver</button>
-      <strong style="font-size:0.85rem;">Vista Previa PDF (A4 Horizontal)</strong>
+      <strong style="font-size:0.84rem;">Vista Previa PDF (A4 Horizontal)</strong>
       <button type="button" class="btn btn-primary" id="btn-print-pdf">Guardar PDF / Imprimir</button>
     </div>
     <div class="preview-scroll">
@@ -868,7 +1000,9 @@
               </svg>
             </div>
             <div style="min-width:0;line-height:1;">
-              <div class="brand-logo-text">baterias<span class="green">a</span>domicilio<span class="green">.es</span></div>
+              <div class="brand-logo-text">
+                baterias<span class="green">a</span>domicilio<span class="green">.es</span>
+              </div>
               <div class="brand-sub">Hoja de Venta</div>
             </div>
           </div>
@@ -900,7 +1034,7 @@
             </tr>
             <tr>
               <th class="col-exp">Expediente</th>
-              <th class="col-asis vertical-text">Asist.</th>
+              <th class="col-asis vertical-text">Asistencia</th>
               <th class="col-mat">Matrícula</th>
               <th class="col-mar">Marca</th>
               <th class="col-mod">Modelo COCHE</th>
@@ -909,7 +1043,7 @@
               <th class="col-bat">Modelo BATERÍA</th>
               <th class="col-efe">Efectivo</th>
               <th class="col-tar">Tarjeta</th>
-              <th class="col-usa vertical-text">Usada</th>
+              <th class="col-usa vertical-text">Usadas</th>
             </tr>
           </thead>
           <tbody id="pdf-sync-tbody"></tbody>
@@ -964,7 +1098,7 @@
   </div>
 
   <script>
-    // Configuración PWA dinámica
+    // Generar icono PNG 512x512 y manifiesto PWA dinámicamente
     (function setupPWA() {
       const svgIcon = `<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
         <rect width="512" height="512" rx="108" fill="#84bd00"/>
@@ -998,7 +1132,7 @@
       img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svgIcon);
     })();
 
-    // Catálogo de vehículos
+    // Catálogo de vehículos (Coche / Moto)
     const VEHICLE_CATALOG = {
       Coche: {
         'Abarth': ['500', '500C', '500e', '595', '600e', '695', 'Grande Punto', 'Punto Evo', '124 Spider'],
@@ -1101,7 +1235,7 @@
       }
     };
 
-    // Catálogo de baterías
+    // Catálogo de baterías coche y moto
     const BATTERY_CATALOG = {
       "Coche — OTROS": [{ label: "DESPLAZAMIENTO — 30€", price: 30 }],
       "Coche — BANNER": [
@@ -1122,7 +1256,7 @@
         { label: "EB457 (B24X) — 115€", price: 115 },
         { label: "EB500 (L1) — 135€", price: 135 },
         { label: "EB501 (L1X) — 125€", price: 125 },
-        { label: "EB558 (G75) — 145€", price: 145 },
+        { label: "EB558 — 145€", price: 145 },
         { label: "EB602 (LB2) — 120€", price: 120 },
         { label: "EB604 (D23) — 135€", price: 135 },
         { label: "EB605 (D23X) — 135€", price: 135 },
@@ -1133,7 +1267,7 @@
         { label: "EB712 (LB3) — 135€", price: 135 },
         { label: "EB740 (L3) — 135€", price: 135 },
         { label: "EB741 (L3X) — 125€", price: 125 },
-        { label: "EB758 (G78) — 145€", price: 145 },
+        { label: "EB758 — 145€", price: 145 },
         { label: "EB802 (LB4) — 145€", price: 145 },
         { label: "EB950 (L5) — 160€", price: 160 },
         { label: "EB954 (D31) — 150€", price: 150 },
@@ -1186,8 +1320,7 @@
         { label: "A10 (AGM-L0) — 165€", price: 165 },
         { label: "A11 (AGM-B34R) — 185€", price: 185 },
         { label: "A12 (AGM-B20R) — 185€", price: 185 },
-        { label: "A13 (B19) — 115€", price: 115 },
-        { label: "A14 (B19) — 115€", price: 115 },
+        { label: "A13-A14 (B19) — 115€", price: 115 },
         { label: "A15 (B19X) — 115€", price: 115 },
         { label: "B18 (LB1) — 125€", price: 125 },
         { label: "B36 (L0) — 125€", price: 125 },
@@ -1316,87 +1449,18 @@
     const ACTIVE_DAY_KEY = "bateriasadomicilio_hoja_ventas_active_day";
     const DRAFT_SERVICE_KEY = "bateriasadomicilio_service_draft";
     const todayStr = () => new Date().toISOString().slice(0, 10);
-    const currentYear = () => new Date().getFullYear();
 
     let retiradasDraft = [];
     let dejadasDraft = [];
     let modalHistoryPushed = false;
 
-    function getServiceFormSnapshot() {
-      const marcaSel = document.getElementById("srv-marca").value;
-      const modeloSel = document.getElementById("srv-modelo-coche").value;
-      return {
-        editId: document.getElementById("edit-service-id").value || "",
-        tipoVehiculo: getCurrentVehicleTipo(),
-        adital: document.getElementById("chk-adital").checked,
-        asistencia: document.getElementById("chk-asistencia").checked,
-        eurobateria: document.getElementById("chk-eurobateria").checked,
-        garantia: document.getElementById("chk-garantia").checked,
-        asistenciaVenta: document.getElementById("chk-asistencia-venta").checked,
-        expedienteVenta: document.getElementById("srv-expediente-venta").value,
-        neumatico: document.getElementById("chk-neumatico").checked,
-        soloArranque: document.getElementById("chk-solo-arranque").checked,
-        usadaEntregada: document.getElementById("chk-usada-entregada").checked,
-        expediente: document.getElementById("srv-expediente").value,
-        matricula: document.getElementById("srv-matricula").value,
-        marcaSel,
-        marcaManual: document.getElementById("srv-marca-manual").value,
-        modeloSel,
-        modeloManual: document.getElementById("srv-modelo-manual").value,
-        modeloBateria: document.getElementById("srv-modelo-bateria").value,
-        pagoTipo: document.querySelector('input[name="pago-tipo"]:checked')?.value || "ninguno",
-        efectivo: document.getElementById("srv-efectivo").value,
-        tarjeta: document.getElementById("srv-tarjeta").value
-      };
+    function currentYear() {
+      const f = (typeof state !== "undefined" && state && state.meta && state.meta.fecha)
+        ? state.meta.fecha
+        : todayStr();
+      const y = String(f).slice(0, 4);
+      return /^\d{4}$/.test(y) ? y : String(new Date().getFullYear());
     }
-
-    function saveServiceDraft() {
-      try {
-        if (!document.getElementById("service-modal").classList.contains("open")) return;
-        localStorage.setItem(DRAFT_SERVICE_KEY, JSON.stringify(getServiceFormSnapshot()));
-      } catch { /* ignorar */ }
-    }
-
-    function clearServiceDraft() {
-      try {
-        localStorage.removeItem(DRAFT_SERVICE_KEY);
-      } catch { /* ignorar */ }
-    }
-
-    function loadServiceDraft() {
-      try {
-        const raw = localStorage.getItem(DRAFT_SERVICE_KEY);
-        return raw ? JSON.parse(raw) : null;
-      } catch {
-        return null;
-      }
-    }
-
-    function closeServiceModal(clearDraft = false) {
-      document.getElementById("service-modal").classList.remove("open");
-      if (clearDraft) clearServiceDraft();
-      if (modalHistoryPushed) {
-        modalHistoryPushed = false;
-        history.back();
-      }
-    }
-
-    window.addEventListener("popstate", () => {
-      const srvModal = document.getElementById("service-modal");
-      const prevModal = document.getElementById("preview-modal");
-      const resetModal = document.getElementById("reset-modal");
-      if (srvModal.classList.contains("open")) {
-        saveServiceDraft();
-        srvModal.classList.remove("open");
-        modalHistoryPushed = false;
-      } else if (prevModal.classList.contains("open")) {
-        prevModal.classList.remove("open");
-        modalHistoryPushed = false;
-      } else if (resetModal.classList.contains("open")) {
-        resetModal.classList.remove("open");
-        modalHistoryPushed = false;
-      }
-    });
 
     function dayStorageKey(date) {
       return `${STORAGE_KEY_PREFIX}${date}`;
@@ -1454,7 +1518,7 @@
             dejadas: Array.isArray(parsed.dejadas) ? parsed.dejadas : []
           };
         }
-      } catch { /* ignorar */ }
+      } catch {}
       return defaultState(date, keepMeta, findPreviousDayClosingCash(date));
     }
 
@@ -1470,27 +1534,54 @@
       try {
         localStorage.setItem(dayStorageKey(state.day), JSON.stringify(state));
         localStorage.setItem(ACTIVE_DAY_KEY, state.day);
-      } catch { /* ignorar */ }
+      } catch {}
+    }
+
+    function switchToDate(nuevaFecha) {
+      if (!nuevaFecha) return;
+      saveState();
+      const keepMeta = { ...state.meta };
+      state = loadDayState(nuevaFecha, keepMeta);
+      retiradasDraft = [];
+      dejadasDraft = [];
+      saveState();
+      hydrateForm();
+      renderServices();
+      renderWarehouseDrafts();
+      updateTotals();
+      syncExpedientePrefix();
     }
 
     function stripPrice(label) {
       return String(label || "").replace(/\s*—\s*\d+€\s*$/, "").trim();
     }
 
+    function findBatteryPrice(label) {
+      for (const group of Object.values(BATTERY_CATALOG)) {
+        const found = group.find((b) => b.label === label);
+        if (found) return found.price;
+      }
+      return null;
+    }
+
     function formatEur(n) {
       return `${Math.round(Number(n) || 0)} €`;
     }
 
+    function formatDateES(isoDate) {
+      if (!isoDate) return "";
+      const parts = String(isoDate).split("-");
+      if (parts.length !== 3) return isoDate;
+      return `${parts[2]}/${parts[1]}/${parts[0].slice(-2)}`;
+    }
+
     function setVehicleTypeButtons(tipo) {
-      const btnCoche = document.getElementById("btn-veh-coche");
-      const btnMoto = document.getElementById("btn-veh-moto");
-      if (btnCoche) btnCoche.classList.toggle("active", tipo === "Coche");
-      if (btnMoto) btnMoto.classList.toggle("active", tipo === "Moto");
+      document.getElementById("btn-veh-coche").classList.toggle("active", tipo === "Coche");
+      document.getElementById("btn-veh-moto").classList.toggle("active", tipo === "Moto");
     }
 
     function getCurrentVehicleTipo() {
-      const btnMoto = document.getElementById("btn-veh-moto");
-      return btnMoto && btnMoto.classList.contains("active") ? "Moto" : "Coche";
+      return document.getElementById("btn-veh-moto").classList.contains("active") ? "Moto" : "Coche";
     }
 
     function populateVehicleBrands(tipo, selectedMarca = "") {
@@ -1566,6 +1657,16 @@
       return exp;
     }
 
+    function syncAsistenciaVentaUI() {
+      const isAsis = document.getElementById("chk-asistencia").checked;
+      const ventaWrap = document.getElementById("asistencia-venta-wrap");
+      const ventaChk = document.getElementById("chk-asistencia-venta");
+      const expVentaWrap = document.getElementById("expediente-venta-wrap");
+      ventaWrap.style.display = isAsis ? "block" : "none";
+      if (!isAsis) ventaChk.checked = false;
+      expVentaWrap.style.display = (isAsis && ventaChk.checked) ? "block" : "none";
+    }
+
     function syncExpedientePrefix() {
       const isAsis = document.getElementById("chk-asistencia").checked;
       const isAdital = document.getElementById("chk-adital").checked;
@@ -1591,11 +1692,103 @@
         tag.classList.add("visible");
         input.placeholder = "000000";
       }
-      if (typeof syncAsistenciaVentaUI === "function") syncAsistenciaVentaUI();
+      syncAsistenciaVentaUI();
     }
 
+    function applyBatteryPayment() {
+      const label = document.getElementById("srv-modelo-bateria").value;
+      const price = findBatteryPrice(label);
+      const pago = document.querySelector('input[name="pago-tipo"]:checked')?.value;
+      const efeInput = document.getElementById("srv-efectivo");
+      const tarInput = document.getElementById("srv-tarjeta");
+
+      if (pago === "efectivo") {
+        if (price !== null) efeInput.value = price;
+        tarInput.value = "";
+      } else if (pago === "tarjeta") {
+        if (price !== null) tarInput.value = price;
+        efeInput.value = "";
+      }
+    }
+
+    // Borrador automático y botón Atrás en el móvil
+    function getServiceFormSnapshot() {
+      return {
+        editId: document.getElementById("edit-service-id").value || "",
+        tipoVehiculo: getCurrentVehicleTipo(),
+        adital: document.getElementById("chk-adital").checked,
+        asistencia: document.getElementById("chk-asistencia").checked,
+        eurobateria: document.getElementById("chk-eurobateria").checked,
+        garantia: document.getElementById("chk-garantia").checked,
+        asistenciaVenta: document.getElementById("chk-asistencia-venta").checked,
+        expedienteVenta: document.getElementById("srv-expediente-venta").value,
+        neumatico: document.getElementById("chk-neumatico").checked,
+        soloArranque: document.getElementById("chk-solo-arranque").checked,
+        usadaEntregada: document.getElementById("chk-usada-entregada").checked,
+        expediente: document.getElementById("srv-expediente").value,
+        matricula: document.getElementById("srv-matricula").value,
+        marcaSel: document.getElementById("srv-marca").value,
+        marcaManual: document.getElementById("srv-marca-manual").value,
+        modeloSel: document.getElementById("srv-modelo-coche").value,
+        modeloManual: document.getElementById("srv-modelo-manual").value,
+        modeloBateria: document.getElementById("srv-modelo-bateria").value,
+        pagoTipo: document.querySelector('input[name="pago-tipo"]:checked')?.value || "ninguno",
+        efectivo: document.getElementById("srv-efectivo").value,
+        tarjeta: document.getElementById("srv-tarjeta").value
+      };
+    }
+
+    function saveServiceDraft() {
+      try {
+        if (!document.getElementById("service-modal").classList.contains("open")) return;
+        localStorage.setItem(DRAFT_SERVICE_KEY, JSON.stringify(getServiceFormSnapshot()));
+      } catch {}
+    }
+
+    function clearServiceDraft() {
+      try { localStorage.removeItem(DRAFT_SERVICE_KEY); } catch {}
+    }
+
+    function loadServiceDraft() {
+      try {
+        const raw = localStorage.getItem(DRAFT_SERVICE_KEY);
+        return raw ? JSON.parse(raw) : null;
+      } catch {
+        return null;
+      }
+    }
+
+    function closeServiceModal(clearDraft = false) {
+      document.getElementById("service-modal").classList.remove("open");
+      if (clearDraft) clearServiceDraft();
+      if (modalHistoryPushed) {
+        modalHistoryPushed = false;
+        history.back();
+      }
+    }
+
+    window.addEventListener("popstate", () => {
+      const srvModal = document.getElementById("service-modal");
+      const prevModal = document.getElementById("preview-modal");
+      const resetModal = document.getElementById("reset-modal");
+      if (srvModal.classList.contains("open")) {
+        saveServiceDraft();
+        srvModal.classList.remove("open");
+        modalHistoryPushed = false;
+      } else if (prevModal.classList.contains("open")) {
+        prevModal.classList.remove("open");
+        modalHistoryPushed = false;
+      } else if (resetModal.classList.contains("open")) {
+        resetModal.classList.remove("open");
+        modalHistoryPushed = false;
+      }
+    });
+
     function hydrateForm() {
-      document.getElementById("fecha-jornada").value = state.meta.fecha || state.day;
+      const fechaActual = state.meta.fecha || state.day;
+      document.getElementById("fecha-jornada").value = fechaActual;
+      const fechaDisplay = document.getElementById("fecha-jornada-display");
+      if (fechaDisplay) fechaDisplay.textContent = formatDateES(fechaActual);
       document.getElementById("instalador").value = state.meta.instalador || "";
       document.getElementById("matricula-furgoneta").value = state.meta.matriculaFurgoneta || "";
       document.getElementById("km-finales").value = state.meta.kmFinales || "";
@@ -1603,7 +1796,7 @@
       document.getElementById("ingresado-banco").value = state.caja.ingresadoBanco ?? 0;
       document.getElementById("usadas-almacen").value = state.caja.usadasAlmacen ?? 0;
       document.getElementById("total-tpv").value = state.caja.totalTpv ?? 0;
-      document.getElementById("day-badge").textContent = state.day === todayStr() ? "Hoy" : state.day;
+      document.getElementById("day-badge").textContent = state.day === todayStr() ? "Hoy" : formatDateES(state.day);
     }
 
     function renderServices() {
@@ -1638,7 +1831,7 @@
           <div class="service-item">
             <div class="service-item-top">
               <span>${formatExpedienteApp(s) || "SIN EXP."} — ${s.matricula || ""}</span>
-              <span style="text-align:right;line-height:1.15;">
+              <span style="text-align:right;line-height:1.15;white-space:nowrap;">
                 ${formatEur(efe + tar)}
                 ${payLabel ? `<br><small style="font-size:0.65rem;font-weight:700;color:#466600;">${payLabel}</small>` : ""}
               </span>
@@ -1764,8 +1957,85 @@
       document.getElementById("sum-saldo-final").textContent = formatEur(saldoFinal);
     }
 
+    function openServiceModal(srv = null) {
+      const draft = !srv ? loadServiceDraft() : null;
+      const source = srv || draft;
+      const tipo = source?.tipoVehiculo === "Moto" ? "Moto" : "Coche";
+      setVehicleTypeButtons(tipo);
+
+      if (draft && !srv) {
+        populateVehicleBrands(tipo, draft.marcaSel || "");
+        populateVehicleModels(tipo, draft.marcaSel || "", draft.modeloSel || "");
+        document.getElementById("srv-marca").value = draft.marcaSel || "";
+        document.getElementById("srv-modelo-coche").value = draft.modeloSel || "";
+        document.getElementById("srv-marca-manual").value = draft.marcaManual || "";
+        document.getElementById("srv-modelo-manual").value = draft.modeloManual || "";
+      } else {
+        const marcaRaw = (srv?.marca || "").trim();
+        const modeloRaw = (srv?.modeloCoche || "").trim();
+        const brands = Object.keys(VEHICLE_CATALOG[tipo] || {});
+        const matchedBrand = brands.find((b) => b.toUpperCase() === marcaRaw.toUpperCase()) || (marcaRaw ? "__OTRA__" : "");
+
+        populateVehicleBrands(tipo, matchedBrand);
+        const models = (matchedBrand && matchedBrand !== "__OTRA__" ? VEHICLE_CATALOG[tipo][matchedBrand] : []) || [];
+        const matchedModel = models.find((m) => m.toUpperCase() === modeloRaw.toUpperCase()) || (modeloRaw ? "__OTRO__" : "");
+        populateVehicleModels(tipo, matchedBrand, matchedModel);
+
+        document.getElementById("srv-marca-manual").value = matchedBrand === "__OTRA__" ? marcaRaw : "";
+        document.getElementById("srv-modelo-manual").value = (matchedBrand === "__OTRA__" || matchedModel === "__OTRO__") ? modeloRaw : "";
+      }
+      syncVehicleManualInputs();
+
+      populateBatterySelect(document.getElementById("srv-modelo-bateria"), true, source?.modeloBateria || "", tipo);
+      document.getElementById("edit-service-id").value = srv?.id || (draft?.editId || "");
+      document.getElementById("modal-service-title").textContent = srv ? "Editar servicio" : "Nuevo servicio";
+      document.getElementById("chk-adital").checked = !!source?.adital;
+      document.getElementById("chk-asistencia").checked = !!source?.asistencia;
+      document.getElementById("chk-eurobateria").checked = !!source?.eurobateria;
+      document.getElementById("chk-garantia").checked = !!source?.garantia;
+      document.getElementById("chk-neumatico").checked = !!source?.neumatico;
+      document.getElementById("chk-solo-arranque").checked = !!source?.soloArranque;
+      document.getElementById("chk-usada-entregada").checked = !!source?.usadaEntregada;
+      document.getElementById("srv-expediente").value = source?.expediente || "";
+      document.getElementById("chk-asistencia-venta").checked = !!(source?.asistencia && source?.asistenciaVenta);
+      document.getElementById("srv-expediente-venta").value = source?.expedienteVenta || "";
+      document.getElementById("srv-matricula").value = source?.matricula || "";
+      document.getElementById("srv-efectivo").value = source?.efectivo ?? "";
+      document.getElementById("srv-tarjeta").value = source?.tarjeta ?? "";
+
+      if (draft && !srv && draft.pagoTipo) {
+        const r = document.getElementById(`pago-${draft.pagoTipo}`);
+        if (r) r.checked = true;
+      } else if (Number(source?.efectivo) > 0) {
+        document.getElementById("pago-efectivo").checked = true;
+      } else if (Number(source?.tarjeta) > 0) {
+        document.getElementById("pago-tarjeta").checked = true;
+      } else {
+        document.getElementById("pago-ninguno").checked = true;
+      }
+
+      syncExpedientePrefix();
+      document.getElementById("service-modal").classList.add("open");
+      if (!modalHistoryPushed) {
+        history.pushState({ modal: "service" }, "");
+        modalHistoryPushed = true;
+      }
+    }
+
+    window.editService = (id) => {
+      const srv = state.services.find((s) => s.id === id);
+      if (srv) openServiceModal(srv);
+    };
+
+    window.deleteService = (id) => {
+      state.services = state.services.filter((s) => s.id !== id);
+      saveState();
+      renderServices();
+      updateTotals();
+    };
+
     function renderPdfPreview() {
-      document.getElementById("p-fecha").textContent = state.meta.fecha || state.day;
+      document.getElementById("p-fecha").textContent = formatDateES(state.meta.fecha || state.day);
       document.getElementById("p-instalador").textContent = state.meta.instalador || "";
       document.getElementById("p-matricula").textContent = (state.meta.matriculaFurgoneta || "").toUpperCase();
       document.getElementById("p-km").textContent = state.meta.kmFinales || "";
@@ -1806,8 +2076,14 @@
       }
       tbody.innerHTML = rowsHtml;
 
-      document.getElementById("p-retiradas").innerHTML = state.retiradas.filter((r) => r.modelo || Number(r.cantidad) > 0).map((r) => `<div>${stripPrice(r.modelo)} — <strong>${r.cantidad}</strong></div>`).join("") || "&nbsp;";
-      document.getElementById("p-dejadas").innerHTML = state.dejadas.filter((d) => d.modelo || Number(d.cantidad) > 0).map((d) => `<div>${stripPrice(d.modelo)} — <strong>${d.cantidad}</strong></div>`).join("") || "&nbsp;";
+      document.getElementById("p-retiradas").innerHTML = state.retiradas
+        .filter((r) => r.modelo || Number(r.cantidad) > 0)
+        .map((r) => `<div>${stripPrice(r.modelo)} — <strong>${r.cantidad}</strong></div>`)
+        .join("") || "&nbsp;";
+      document.getElementById("p-dejadas").innerHTML = state.dejadas
+        .filter((d) => d.modelo || Number(d.cantidad) > 0)
+        .map((d) => `<div>${stripPrice(d.modelo)} — <strong>${d.cantidad}</strong></div>`)
+        .join("") || "&nbsp;";
 
       const totalEfe = state.services.reduce((acc, s) => acc + (Number(s.efectivo) || 0), 0);
       const totalTar = state.services.reduce((acc, s) => acc + (Number(s.tarjeta) || 0), 0);
@@ -1829,107 +2105,71 @@
       document.getElementById("p-sum-tpv").textContent = formatEur(Number(state.caja.totalTpv) || 0);
     }
 
-    window.editService = (id) => {
-      const srv = state.services.find((s) => s.id === id);
-      if (srv) openServiceModal(srv);
-    };
+    // Event Listeners
+    document.getElementById("fecha-jornada").addEventListener("change", (e) => {
+      switchToDate(e.target.value || todayStr());
+    });
 
-    window.deleteService = (id) => {
-      state.services = state.services.filter((s) => s.id !== id);
+    document.getElementById("instalador").addEventListener("input", (e) => {
+      state.meta.instalador = e.target.value;
       saveState();
-      renderServices();
-      updateTotals();
-    };
+    });
 
-    document.getElementById("instalador").addEventListener("input", (e) => { state.meta.instalador = e.target.value; saveState(); });
     document.getElementById("matricula-furgoneta").addEventListener("input", (e) => {
       e.target.value = e.target.value.toUpperCase();
       state.meta.matriculaFurgoneta = e.target.value;
       saveState();
     });
-    function openServiceModal(srv = null) {
-      const draft = !srv ? loadServiceDraft() : null;
-      const source = srv || draft;
-      const tipo = source?.tipoVehiculo === "Moto" ? "Moto" : "Coche";
-      setVehicleTypeButtons(tipo);
 
-      if (draft && !srv) {
-        populateVehicleBrands(tipo, draft.marcaSel === "__OTRA__" ? "__OTRA__" : (draft.marcaSel || ""));
-        populateVehicleModels(tipo, draft.marcaSel || "", draft.modeloSel || "");
-        document.getElementById("srv-marca").value = draft.marcaSel || "";
-        document.getElementById("srv-modelo-coche").value = draft.modeloSel || "";
-        document.getElementById("srv-marca-manual").value = draft.marcaManual || "";
-        document.getElementById("srv-modelo-manual").value = draft.modeloManual || "";
-      } else {
-        const marcaRaw = (srv?.marca || "").trim();
-        const modeloRaw = (srv?.modeloCoche || "").trim();
-        const brands = Object.keys(VEHICLE_CATALOG[tipo] || {});
-        const matchedBrand = brands.find((b) => b.toUpperCase() === marcaRaw.toUpperCase()) || (marcaRaw ? "__OTRA__" : "");
+    document.getElementById("km-finales").addEventListener("input", (e) => {
+      state.meta.kmFinales = e.target.value;
+      saveState();
+    });
 
-        populateVehicleBrands(tipo, matchedBrand);
-        const models = (matchedBrand && matchedBrand !== "__OTRA__" ? VEHICLE_CATALOG[tipo][matchedBrand] : []) || [];
-        const matchedModel = models.find((m) => m.toUpperCase() === modeloRaw.toUpperCase()) || (modeloRaw ? "__OTRO__" : "");
-        populateVehicleModels(tipo, matchedBrand, matchedModel);
+    ["saldo-anterior", "ingresado-banco", "usadas-almacen", "total-tpv"].forEach((id) => {
+      document.getElementById(id).addEventListener("input", () => {
+        state.caja.saldoAnterior = Number(document.getElementById("saldo-anterior").value) || 0;
+        state.caja.ingresadoBanco = Number(document.getElementById("ingresado-banco").value) || 0;
+        state.caja.usadasAlmacen = Number(document.getElementById("usadas-almacen").value) || 0;
+        state.caja.totalTpv = Number(document.getElementById("total-tpv").value) || 0;
+        saveState();
+        updateTotals();
+      });
+    });
 
-        document.getElementById("srv-marca-manual").value = matchedBrand === "__OTRA__" ? marcaRaw : "";
-        document.getElementById("srv-modelo-manual").value = (matchedBrand === "__OTRA__" || matchedModel === "__OTRO__") ? modeloRaw : "";
-      }
-      syncVehicleManualInputs();
+    document.getElementById("btn-nueva-jornada").addEventListener("click", () => {
+      document.getElementById("reset-modal").classList.add("open");
+      if (!modalHistoryPushed) { history.pushState({ modal: "reset" }, ""); modalHistoryPushed = true; }
+    });
 
-      populateBatterySelect(document.getElementById("srv-modelo-bateria"), true, source?.modeloBateria || "", tipo);
-      document.getElementById("edit-service-id").value = srv?.id || (draft?.editId || "");
-      document.getElementById("modal-service-title").textContent = srv ? "Editar servicio" : "Nuevo servicio";
-      document.getElementById("chk-adital").checked = !!source?.adital;
-      document.getElementById("chk-asistencia").checked = !!source?.asistencia;
-      document.getElementById("chk-eurobateria").checked = !!source?.eurobateria;
-      document.getElementById("chk-garantia").checked = !!source?.garantia;
-      document.getElementById("chk-neumatico").checked = !!source?.neumatico;
-      document.getElementById("chk-solo-arranque").checked = !!source?.soloArranque;
-      document.getElementById("chk-usada-entregada").checked = !!source?.usadaEntregada;
-      document.getElementById("srv-expediente").value = source?.expediente || "";
-      document.getElementById("chk-asistencia-venta").checked = !!(source?.asistencia && source?.asistenciaVenta);
-      document.getElementById("srv-expediente-venta").value = source?.expedienteVenta || "";
-      document.getElementById("srv-matricula").value = source?.matricula || "";
-      document.getElementById("srv-efectivo").value = source?.efectivo ?? "";
-      document.getElementById("srv-tarjeta").value = source?.tarjeta ?? "";
+    document.getElementById("btn-cancel-reset").addEventListener("click", () => {
+      document.getElementById("reset-modal").classList.remove("open");
+      if (modalHistoryPushed) { modalHistoryPushed = false; history.back(); }
+    });
 
-      if (draft && !srv && draft.pagoTipo) {
-        const radio = document.getElementById(`pago-${draft.pagoTipo}`);
-        if (radio) radio.checked = true;
-      } else if (Number(source?.efectivo) > 0) {
-        document.getElementById("pago-efectivo").checked = true;
-      } else if (Number(source?.tarjeta) > 0) {
-        document.getElementById("pago-tarjeta").checked = true;
-      } else {
-        document.getElementById("pago-ninguno").checked = true;
-      }
+    document.getElementById("btn-confirm-reset").addEventListener("click", () => {
+      const keepMeta = { ...state.meta };
+      const prevSaldo = findPreviousDayClosingCash(state.day);
+      state = defaultState(state.day, keepMeta, prevSaldo);
+      retiradasDraft = [];
+      dejadasDraft = [];
+      saveState();
+      hydrateForm();
+      renderServices();
+      renderWarehouseDrafts();
+      updateTotals();
+      document.getElementById("reset-modal").classList.remove("open");
+      if (modalHistoryPushed) { modalHistoryPushed = false; history.back(); }
+    });
 
-      syncExpedientePrefix();
-      document.getElementById("service-modal").classList.add("open");
-      if (!modalHistoryPushed) {
-        history.pushState({ modal: "service" }, "");
-        modalHistoryPushed = true;
-      }
-    }
     document.getElementById("btn-open-service").addEventListener("click", () => openServiceModal(null));
     document.getElementById("btn-cancel-service").addEventListener("click", () => closeServiceModal(true));
-
     document.getElementById("service-form").addEventListener("input", saveServiceDraft);
     document.getElementById("service-form").addEventListener("change", saveServiceDraft);
 
-    function syncAsistenciaVentaUI() {
-      const isAsis = document.getElementById("chk-asistencia").checked;
-      const ventaWrap = document.getElementById("asistencia-venta-wrap");
-      const ventaChk = document.getElementById("chk-asistencia-venta");
-      const expVentaWrap = document.getElementById("expediente-venta-wrap");
-      if (ventaWrap) ventaWrap.style.display = isAsis ? "block" : "none";
-      if (!isAsis && ventaChk) ventaChk.checked = false;
-      if (expVentaWrap) expVentaWrap.style.display = (isAsis && ventaChk && ventaChk.checked) ? "block" : "none";
-    }
-
     ["btn-veh-coche", "btn-veh-moto"].forEach((id) => {
-      document.getElementById(id).addEventListener("click", (e) => {
-        const tipo = e.currentTarget.dataset.tipo;
+      document.getElementById(id).addEventListener("click", () => {
+        const tipo = document.getElementById(id).dataset.tipo;
         setVehicleTypeButtons(tipo);
         populateVehicleBrands(tipo, "");
         populateVehicleModels(tipo, "", "");
@@ -1941,47 +2181,54 @@
       });
     });
 
+    document.getElementById("srv-marca").addEventListener("change", (e) => {
+      const tipo = getCurrentVehicleTipo();
+      populateVehicleModels(tipo, e.target.value, "");
+      document.getElementById("srv-modelo-manual").value = "";
+      syncVehicleManualInputs();
+    });
+
+    document.getElementById("srv-modelo-coche").addEventListener("change", () => {
+      document.getElementById("srv-modelo-manual").value = "";
+      syncVehicleManualInputs();
+    });
+
+    ["chk-adital", "chk-asistencia", "chk-eurobateria", "chk-garantia"].forEach((id) => {
+      document.getElementById(id).addEventListener("change", (e) => {
+        if (e.target.checked) {
+          ["chk-adital", "chk-asistencia", "chk-eurobateria", "chk-garantia"].forEach((otherId) => {
+            if (otherId !== id) document.getElementById(otherId).checked = false;
+          });
+        }
+        syncExpedientePrefix();
+      });
+    });
+
     document.getElementById("chk-asistencia-venta").addEventListener("change", syncAsistenciaVentaUI);
-    document.getElementById("srv-matricula").addEventListener("input", (e) => { e.target.value = e.target.value.toUpperCase(); });
 
-    function findBatteryPrice(label) {
-      for (const items of Object.values(BATTERY_CATALOG)) {
-        const found = items.find((b) => b.label === label);
-        if (found) return found.price;
-      }
-      return null;
-    }
-
-    function applyBatteryPayment() {
-      const label = document.getElementById("srv-modelo-bateria").value;
-      const price = findBatteryPrice(label);
-      const pago = document.querySelector('input[name="pago-tipo"]:checked')?.value;
-      const efeInput = document.getElementById("srv-efectivo");
-      const tarInput = document.getElementById("srv-tarjeta");
-
-      if (pago === "efectivo") {
-        if (price !== null) efeInput.value = price;
-        tarInput.value = "";
-      } else if (pago === "tarjeta") {
-        if (price !== null) tarInput.value = price;
-        efeInput.value = "";
-      }
-    }
+    document.getElementById("srv-matricula").addEventListener("input", (e) => {
+      e.target.value = e.target.value.toUpperCase();
+    });
 
     document.getElementById("srv-modelo-bateria").addEventListener("change", applyBatteryPayment);
-    document.querySelectorAll('input[name="pago-tipo"]').forEach((r) => r.addEventListener("change", applyBatteryPayment));
+    document.querySelectorAll('input[name="pago-tipo"]').forEach((r) => {
+      r.addEventListener("change", applyBatteryPayment);
+    });
 
     document.getElementById("service-form").addEventListener("submit", (e) => {
       e.preventDefault();
       const editId = document.getElementById("edit-service-id").value;
+      const tipoVehiculo = getCurrentVehicleTipo();
       const marcaSel = document.getElementById("srv-marca").value;
       const modeloSel = document.getElementById("srv-modelo-coche").value;
       const isAsis = document.getElementById("chk-asistencia").checked;
       const isVenta = isAsis && document.getElementById("chk-asistencia-venta").checked;
+      const marcaFinal = (marcaSel === "__OTRA__" ? document.getElementById("srv-marca-manual").value : marcaSel).trim().toUpperCase();
+      const modeloFinal = ((marcaSel === "__OTRA__" || modeloSel === "__OTRO__") ? document.getElementById("srv-modelo-manual").value : modeloSel).trim().toUpperCase();
 
       const payload = {
         id: editId || String(Date.now()),
-        tipoVehiculo: getCurrentVehicleTipo(),
+        tipoVehiculo,
         adital: document.getElementById("chk-adital").checked,
         asistencia: isAsis,
         eurobateria: document.getElementById("chk-eurobateria").checked,
@@ -1993,8 +2240,8 @@
         usadaEntregada: document.getElementById("chk-usada-entregada").checked,
         expediente: document.getElementById("srv-expediente").value.trim(),
         matricula: document.getElementById("srv-matricula").value.trim().toUpperCase(),
-        marca: (marcaSel === "__OTRA__" ? document.getElementById("srv-marca-manual").value : marcaSel).trim().toUpperCase(),
-        modeloCoche: ((marcaSel === "__OTRA__" || modeloSel === "__OTRO__") ? document.getElementById("srv-modelo-manual").value : modeloSel).trim().toUpperCase(),
+        marca: marcaFinal,
+        modeloCoche: modeloFinal,
         modeloBateria: document.getElementById("srv-modelo-bateria").value,
         efectivo: Number(document.getElementById("srv-efectivo").value) || 0,
         tarjeta: Number(document.getElementById("srv-tarjeta").value) || 0
@@ -2016,18 +2263,14 @@
     document.getElementById("btn-open-preview").addEventListener("click", () => {
       renderPdfPreview();
       document.getElementById("preview-modal").classList.add("open");
-      if (!modalHistoryPushed) {
-        history.pushState({ modal: "preview" }, "");
-        modalHistoryPushed = true;
-      }
+      if (!modalHistoryPushed) { history.pushState({ modal: "preview" }, ""); modalHistoryPushed = true; }
     });
+
     document.getElementById("btn-close-preview").addEventListener("click", () => {
       document.getElementById("preview-modal").classList.remove("open");
-      if (modalHistoryPushed) {
-        modalHistoryPushed = false;
-        history.back();
-      }
+      if (modalHistoryPushed) { modalHistoryPushed = false; history.back(); }
     });
+
     document.getElementById("btn-print-pdf").addEventListener("click", () => {
       renderPdfPreview();
       window.print();
